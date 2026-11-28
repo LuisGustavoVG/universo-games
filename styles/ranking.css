@@ -568,6 +568,7 @@
 }
 
 /* Corredor do castelo */
+/* Corredor do castelo */
 .jogo-item-mario::before {
     content: "";
     position: absolute;
@@ -592,6 +593,24 @@
 .jogo-item-mario .jogo-impacto {
     padding: 14px 18px;
     border-radius: 8px;
-    background-color: rgba(56, 51, 47, 0.8);
+    border-left: 4px solid rgba(255, 214, 70, 0.75);
+    background-color: rgba(34, 25, 19, 0.38);
+    backdrop-filter: blur(3px);
     line-height: 1.6;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
+
+.jogo-item-mario::after {
+    content: "";
+    position: absolute;
+    top: 12%;
+    bottom: 22%;
+    left: 30%;
+    right: 30%;
+    z-index: 0;
+    pointer-events: none;
+
+    background-image: url("https://spng.pngfind.com/pngs/s/78-783814_princess-peach-stained-glass-window-from-super-mario.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: auto 88%;
