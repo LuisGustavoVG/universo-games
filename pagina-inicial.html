@@ -7,23 +7,27 @@
     <link rel="stylesheet" href="styles/template.css" />
   </head>
   <body>
+    <!-- Cabeçalho principal da página -->
     <header>
+      <!-- Container responsável por agrupar o banner e o título -->
       <div class="banner">
         <img
           src="https://img.magnific.com/premium-photo/retro-gaming-tournament-banner-design-with-neon-pixel-art-classic-consoles_416256-124764.jpg?semt=ais_hybrid&w=740&q=80"
           alt="banner de boas vidas"
         />
-
+        <!-- Área que contém o título e a mensagem de boas-vindas -->
         <div class="titulo">
           <h1>Universo Game</h1>
           <p>Bem vindo(a) ao seu potal definitivo de jogos!</p>
         </div>
       </div>
     </header>
-
+    <!-- Container que organiza o menu lateral e a área principal de conteúdo -->
     <div class="conteudo">
+      <!-- Menu lateral de navegação do site -->
       <aside>
         <ul>
+          <!-- Cada link carrega uma página dentro do iframe identificado como "conteudo" -->
           <li><a href="pages/noticias.html" target="conteudo">Noticias</a></li>
           <li>
             <a href="pages/ranking-jogos.html" target="conteudo"
@@ -40,13 +44,14 @@
           </li>
         </ul>
       </aside>
+      <!-- Área principal destinada à exibição do conteúdo -->
       <main>
         <section>
           <iframe src="pages/noticias.html" name="conteudo"></iframe>
         </section>
       </main>
     </div>
-
+    <!-- Rodapé do site -->
     <footer>
       <p>Um universo de possibilidade. Um mundo de jogos</p>
       <p>&copy; 2026 - Projeto front-end</p>
