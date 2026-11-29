@@ -528,7 +528,7 @@
     font-family: "Fredoka", Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     font-size: 13pt;
 
-    background-color: #3b2a1e;
+    background: linear-gradient(180deg, #4aa8e0 0%, #b5e3f7 100%);
 
     border: 4px solid #d9a81e;
     border-radius: 10px;
@@ -567,21 +567,6 @@
         8px 8px 10px rgba(0, 0, 0, 0.5);
 }
 
-/* Corredor do castelo */
-/* Corredor do castelo */
-.jogo-item-mario::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    z-index: 0;
-    pointer-events: none;
-
-    background-size: 100% 100%;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='0,0 100,0 70,12 30,12' fill='%238c7a6b'/%3E%3Cpolygon points='0,0 30,12 30,78 0,100' fill='%23b9a58f'/%3E%3Cpolygon points='100,0 70,12 70,78 100,100' fill='%23a8947e'/%3E%3Cpolygon points='0,100 30,78 70,78 100,100' fill='%236e5a4b'/%3E%3Cpolygon points='25,100 40,78 60,78 75,100' fill='%23a3202a' stroke='%23e0b43a' stroke-width='0.6'/%3E%3Crect x='30' y='12' width='40' height='66' fill='%23e6d5b8'/%3E%3C/svg%3E");
-}
 
 .jogo-item-mario article {
     position: relative;
@@ -600,17 +585,58 @@
     text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
 
+
+.jogo-item-mario::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: url("https://i.imgur.com/HAG1yKR.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    z-index: 0;
+}
+
+.jogo-item-mario {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    border: 9px solid #57351f;
+    border-radius: 7px;
+
+    box-shadow:
+        /* Filete externo */
+        0 0 0 4px #b58a48,
+
+        /* Profundidade da madeira */
+        0 3px 5px rgba(0, 0, 0, 0.5),
+
+        /* Acabamento interno */
+        inset 0 0 0 2px #d5ad68,
+        inset 0 0 0 4px #8a572e,
+        inset 0 0 0 6px #c18b49,
+        inset 0 0 0 8px #59371f;
+}
+
+.jogo-item-mario > * {
+    position: relative;
+    z-index: 1;
+}
+
+
 .jogo-item-mario::after {
     content: "";
     position: absolute;
-    top: 12%;
-    bottom: 22%;
-    left: 30%;
-    right: 30%;
+    inset: 0;
+
+    background: rgba(20, 30, 45, 0.35);
+
     z-index: 0;
     pointer-events: none;
+}
 
-    background-image: url("https://spng.pngfind.com/pngs/s/78-783814_princess-peach-stained-glass-window-from-super-mario.png");
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: auto 88%;
+
+/* -------- Outer Wilds --------- */
