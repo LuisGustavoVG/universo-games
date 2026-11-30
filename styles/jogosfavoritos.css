@@ -138,6 +138,32 @@ body {
   text-transform: uppercase;
 }
 
+/* ===== CONTEUDO MOSTRAR MAIS ====*/
+
+.btn-mais{
+  display: block;
+  font-size: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-decoration: none;
+  text-align: center;
+  color: #f0e6d2;
+  background-color: #ff4757;
+  padding: 8px 6px;
+  border: 3px solid #590d15;
+  border-radius: 6px;
+  transition: all 0.1s ease;
+}
+
+.mostrar-mais {
+  display: none;
+}
+
+.mostrar-mais.ativo {
+  display: block;
+}
+
 /* ===== RESPONSIVIDADE ===== */
 
 @media (max-width: 600px) {
@@ -171,3 +197,4 @@ body {
     font-size: 13px;
   }
 }
+/* 
