@@ -734,3 +734,51 @@
 
 
 
+
+
+
+/* ----- Telas estreitas: tudo menor, mas com os enfeites ----- */
+@media (max-width: 1000px) {
+
+    /* 3 colunas continuam, só que mais enxutas */
+    .jogo-topo,
+    .jogo-item-mariow .jogo-topo {
+        grid-template-columns: 220px minmax(0, 1fr) 130px;
+        gap: 20px;
+    }
+
+    /* Capa se ajusta à coluna dela */
+    .jogo-topo .jogo-capa {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    /* Triforce menor */
+    .jogo-item-zelda .jogo-topo::after {
+        width: 130px;
+        height: 113px;
+    }
+
+    /* Bloco "?" do Mario World menor */
+    .jogo-item-mariow .jogo-topo::after {
+        width: 110px;
+        height: 110px;
+    }
+
+    /* Estrela do Mario 64 menor */
+    .jogo-item-mario .jogo-topo::after {
+        width: 115px;
+        height: 115px;
+    }
+
+    /* Brilho que fica atrás dos enfeites */
+    .jogo-item-zelda .jogo-topo::before,
+    .jogo-item-mario .jogo-topo::before {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+
+
+
