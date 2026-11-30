@@ -731,6 +731,10 @@
 
 .jogo-titulo-outer-wilds {
     font-family: "Space Mono", 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 28pt;
+    margin: 0 0 0 10px;
 }
 
 .jogo-item-outer-wilds {
