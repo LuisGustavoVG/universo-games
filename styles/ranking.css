@@ -840,10 +840,147 @@
         no-repeat, no-repeat, no-repeat, no-repeat;
 }
 
+    /* Decoração do sol */
 
+    .jogo-item-outer-wilds .jogo-topo::before,
+    .jogo-item-outer-wilds .jogo-topo::after {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
 
+    position: relative;
+    border-radius: 50%;
+    pointer-events: none;
+    will-change: transform, opacity, filter;
+}
 
+.jogo-item-outer-wilds .jogo-topo::before {
+    width: 240px;
+    height: 240px;
 
+    background: radial-gradient(circle,
+         rgba(255, 170, 60, 0.5) 0%,
+         rgba(255, 120, 40, 0.2) 40%,
+        transparent 70%);
+
+    animation: ow-sol-brilho 22s infinite;
+}
+
+.jogo-item-outer-wilds .jogo-topo::after {
+    width: 150px;
+    height: 150px; 
+
+    background: radial-gradient(circle at 42% 38%,
+    #fff3b8 0%,
+        #ffd24a 30%,
+        #ff9a24 68%,
+        #e2531a 100%);
+    outline: 4px solid rgba(255, 235, 200, 0);
+
+    animation: 
+        ow-sol-corpo 22s infinite,
+        ow-sol-tremor 22s infinite;
+}
+
+.jogo-item-outer-wilds .jogo-capa,
+.jogo-item-outer-wilds .jogo-resumo {
+    position: relative;
+    z-index: 1;
+}
+
+    /* fases do sol até explosão */
+
+@keyframes ow-sol-corpo {
+    0%, 10% {
+        transform: scale(1);
+        opacity: 1;
+        filter: hue-rotate(0deg) saturate(1) brightness(1) drop-shadow(0 0 16px rgba(255, 170, 60, 0.7));
+        outline-color: rgba(255, 235, 200, 0);
+    }
+    45% {
+        outline-color: rgba(255, 235, 200, 0);
+        transform: scale(1.15);
+        filter: hue-rotate(-14deg) saturate(1.15) brightness(1) drop-shadow(0 0 22px rgba(255, 120, 40, 0.75));
+    }
+    72% {
+        outline-color: rgba(255, 235, 200, 0);
+        transform: scale(1.6);
+        opacity: 1;
+        filter: hue-rotate(-38deg) saturate(1.5) brightness(0.85) drop-shadow(0 0 34px rgba(255, 50, 20, 0.85));
+    }
+    78% {
+        outline-color: rgba(255, 235, 200, 0);
+        transform: scale(1.75);
+        filter: hue-rotate(-38deg) saturate(1.6) brightness(1.1) drop-shadow(0 0 50px rgba(255, 80, 30, 1));
+        animation-timing-function: cubic-bezier(0.6, 0, 1, 1);
+    }
+    79% {
+        outline-color: rgba(255, 235, 200, 0);
+        transform: scale(0.7);
+        filter: hue-rotate(-20deg) saturate(0.5) brightness(1.8) drop-shadow(0 0 60px rgba(255, 255, 255, 1));
+        animation-timing-function: cubic-bezier(0.1, 0.9, 0.2, 1);
+    }
+    81% {
+        transform: scale(4.5);
+        opacity: 0.9;
+        filter: hue-rotate(0deg) saturate(0.3) brightness(1.8) drop-shadow(0 0 80px rgba(255, 255, 255, 1));
+        outline-color: rgba(255, 240, 210, 0.9);
+    }
+    86% {
+        transform: scale(7);
+        opacity: 0;
+        filter: hue-rotate(0deg) saturate(0.6) brightness(1.4) drop-shadow(0 0 80px rgba(255, 200, 120, 0));
+        outline-color: rgba(255, 240, 210, 0);
+    }
+    90% {
+        transform: scale(0.5);
+        opacity: 0;
+        filter: hue-rotate(0deg) saturate(1) brightness(1) drop-shadow(0 0 16px rgba(255, 170, 60, 0.7));
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+        filter: hue-rotate(0deg) saturate(1) brightness(1) drop-shadow(0 0 16px rgba(255, 170, 60, 0.7));
+        outline-color: rgba(255, 235, 200, 0);
+    }
+}
+
+/* Brilho em volta: acompanha o sol e abre num clarão na explosão */
+@keyframes ow-sol-brilho {
+    0%, 10% { transform: scale(1); opacity: 0.55; filter: hue-rotate(0deg); }
+    45% { transform: scale(1.2); opacity: 0.65; filter: hue-rotate(-14deg); }
+    72% { transform: scale(1.6); opacity: 0.8; filter: hue-rotate(-38deg); }
+    78% { transform: scale(1.9); opacity: 0.9; filter: hue-rotate(-38deg); }
+    81% { transform: scale(3); opacity: 1; filter: hue-rotate(0deg); }
+    86% { transform: scale(4); opacity: 0; filter: hue-rotate(0deg); }
+    90% { transform: scale(1); opacity: 0; filter: hue-rotate(0deg); }
+    100% { transform: scale(1); opacity: 0.55; filter: hue-rotate(0deg); }
+}
+
+/* Tremor do sol pouco antes de explodir */
+@keyframes ow-sol-tremor {
+    0%, 62%, 79%, 100% { translate: 0 0; }
+    64% { translate: 2px -1px; }
+    66% { translate: -2px 1px; }
+    68% { translate: 2px 2px; }
+    70% { translate: -3px -1px; }
+    72% { translate: 3px 1px; }
+    74% { translate: -3px 2px; }
+    76% { translate: 4px -2px; }
+    77% { translate: -4px 2px; }
+    78% { translate: 3px -3px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .jogo-item-outer-wilds .jogo-topo::before,
+    .jogo-item-outer-wilds .jogo-topo::after {
+        animation: none;
+    }
+}
+
+    /* ------- Dragon Quest ------- */
 
 
 
