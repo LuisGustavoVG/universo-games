@@ -83,6 +83,7 @@ aside a {
   border-radius: 6px;
   box-shadow: 0 5px 0 #991b26;
   transition: all 0.1s ease;
+  outline: none;
 }
 aside a:hover {
   background-color: #ff6b81;
