@@ -1,0 +1,368 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Glow filters -->
+    <filter id="starGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="1.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="starGlowStrong" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="sunGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="planetGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Gradients -->
+    <radialGradient id="sunCore" cx="35%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#fff6c8"/>
+      <stop offset="18%" stop-color="#ffe566"/>
+      <stop offset="42%" stop-color="#ff9a1f"/>
+      <stop offset="72%" stop-color="#ff4d00"/>
+      <stop offset="100%" stop-color="#c91a00"/>
+    </radialGradient>
+    <radialGradient id="sunCorona" cx="40%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#ffcc44" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#ff6b1a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff2a00" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="emberCore" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffe8a0"/>
+      <stop offset="40%" stop-color="#ff9a2e"/>
+      <stop offset="100%" stop-color="#c45a00"/>
+    </radialGradient>
+
+    <linearGradient id="twinsBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0a040"/>
+      <stop offset="35%" stop-color="#c46a20"/>
+      <stop offset="70%" stop-color="#8a3a10"/>
+      <stop offset="100%" stop-color="#4a1e08"/>
+    </linearGradient>
+    <radialGradient id="twinsTop" cx="50%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#ffe8a0"/>
+      <stop offset="60%" stop-color="#ffb040"/>
+      <stop offset="100%" stop-color="#d07020"/>
+    </radialGradient>
+
+    <radialGradient id="timberHearth" cx="42%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#8fd4a8"/>
+      <stop offset="45%" stop-color="#3a9e6a"/>
+      <stop offset="100%" stop-color="#1a5a3a"/>
+    </radialGradient>
+    <radialGradient id="timberOcean" cx="55%" cy="55%" r="40%">
+      <stop offset="0%" stop-color="#6ec8e8"/>
+      <stop offset="100%" stop-color="#2a7aa0"/>
+    </radialGradient>
+
+    <radialGradient id="brittleHollow" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#b8a0c8"/>
+      <stop offset="50%" stop-color="#6a5a7a"/>
+      <stop offset="100%" stop-color="#3a2a4a"/>
+    </radialGradient>
+
+    <radialGradient id="giantsDeep" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#7ee8d0"/>
+      <stop offset="40%" stop-color="#2ab8a0"/>
+      <stop offset="100%" stop-color="#0a5a50"/>
+    </radialGradient>
+    <linearGradient id="giantsBands" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0%" stop-color="#1a8a70" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#0a6a58" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#1a8a70" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <radialGradient id="darkBramble" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#4a6a8a"/>
+      <stop offset="50%" stop-color="#2a3a5a"/>
+      <stop offset="100%" stop-color="#0a1525"/>
+    </radialGradient>
+
+    <radialGradient id="quantumMoon" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#f0f0f8"/>
+      <stop offset="60%" stop-color="#c0c0d0"/>
+      <stop offset="100%" stop-color="#808090"/>
+    </radialGradient>
+
+    <radialGradient id="lantern" cx="40%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#ffd070"/>
+      <stop offset="50%" stop-color="#ff8020"/>
+      <stop offset="100%" stop-color="#a03000"/>
+    </radialGradient>
+
+    <radialGradient id="attlerock" cx="40%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#b0a898"/>
+      <stop offset="100%" stop-color="#5a5040"/>
+    </radialGradient>
+
+    <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.65"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Black space background -->
+  <rect width="1600" height="700" fill="#02040a"/>
+
+  <!-- Distant stars (small, many) -->
+  <g filter="url(#starGlow)" opacity="0.85">
+    <circle cx="120" cy="80" r="1.1" fill="#e8f0ff"/>
+    <circle cx="210" cy="140" r="0.8" fill="#c8d8ff"/>
+    <circle cx="340" cy="45" r="1.3" fill="#fff8e0"/>
+    <circle cx="480" cy="110" r="0.9" fill="#e0e8ff"/>
+    <circle cx="590" cy="30" r="1.0" fill="#ffffff"/>
+    <circle cx="720" cy="95" r="0.7" fill="#d0e0ff"/>
+    <circle cx="850" cy="60" r="1.2" fill="#fff0c0"/>
+    <circle cx="980" cy="130" r="0.8" fill="#e8f0ff"/>
+    <circle cx="1100" cy="40" r="1.1" fill="#ffffff"/>
+    <circle cx="1220" cy="100" r="0.9" fill="#c8d8ff"/>
+    <circle cx="1350" cy="70" r="1.0" fill="#fff8e0"/>
+    <circle cx="1480" cy="150" r="0.7" fill="#e0e8ff"/>
+    <circle cx="80" cy="220" r="0.9" fill="#ffffff"/>
+    <circle cx="250" cy="280" r="1.2" fill="#e8f0ff"/>
+    <circle cx="400" cy="200" r="0.8" fill="#c8d8ff"/>
+    <circle cx="530" cy="260" r="1.0" fill="#fff0c0"/>
+    <circle cx="680" cy="180" r="0.7" fill="#e0e8ff"/>
+    <circle cx="810" cy="240" r="1.1" fill="#ffffff"/>
+    <circle cx="940" cy="210" r="0.9" fill="#d0e0ff"/>
+    <circle cx="1070" cy="280" r="0.8" fill="#fff8e0"/>
+    <circle cx="1200" cy="190" r="1.2" fill="#e8f0ff"/>
+    <circle cx="1330" cy="250" r="0.7" fill="#c8d8ff"/>
+    <circle cx="1460" cy="220" r="1.0" fill="#ffffff"/>
+    <circle cx="150" cy="350" r="0.8" fill="#e0e8ff"/>
+    <circle cx="300" cy="400" r="1.1" fill="#fff0c0"/>
+    <circle cx="450" cy="320" r="0.9" fill="#ffffff"/>
+    <circle cx="600" cy="380" r="0.7" fill="#d0e0ff"/>
+    <circle cx="750" cy="340" r="1.2" fill="#e8f0ff"/>
+    <circle cx="900" cy="410" r="0.8" fill="#c8d8ff"/>
+    <circle cx="1050" cy="360" r="1.0" fill="#fff8e0"/>
+    <circle cx="1180" cy="430" r="0.9" fill="#e0e8ff"/>
+    <circle cx="1310" cy="380" r="0.7" fill="#ffffff"/>
+    <circle cx="1440" cy="450" r="1.1" fill="#d0e0ff"/>
+    <circle cx="90" cy="480" r="0.9" fill="#fff0c0"/>
+    <circle cx="220" cy="520" r="1.0" fill="#e8f0ff"/>
+    <circle cx="370" cy="490" r="0.8" fill="#c8d8ff"/>
+    <circle cx="520" cy="550" r="1.2" fill="#ffffff"/>
+    <circle cx="670" cy="500" r="0.7" fill="#e0e8ff"/>
+    <circle cx="820" cy="560" r="1.0" fill="#fff8e0"/>
+    <circle cx="970" cy="510" r="0.9" fill="#d0e0ff"/>
+    <circle cx="1120" cy="570" r="0.8" fill="#e8f0ff"/>
+    <circle cx="1270" cy="530" r="1.1" fill="#ffffff"/>
+    <circle cx="1400" cy="580" r="0.7" fill="#c8d8ff"/>
+    <circle cx="1550" cy="500" r="1.0" fill="#fff0c0"/>
+    <!-- Extra denser field -->
+    <circle cx="180" cy="170" r="0.6" fill="#a0b8ff"/>
+    <circle cx="460" cy="70" r="0.6" fill="#ffffff"/>
+    <circle cx="640" cy="140" r="0.5" fill="#d0e0ff"/>
+    <circle cx="880" cy="20" r="0.6" fill="#fff8e0"/>
+    <circle cx="1150" cy="160" r="0.5" fill="#e0e8ff"/>
+    <circle cx="1380" cy="90" r="0.6" fill="#ffffff"/>
+    <circle cx="100" cy="300" r="0.5" fill="#c8d8ff"/>
+    <circle cx="350" cy="250" r="0.6" fill="#e8f0ff"/>
+    <circle cx="560" cy="310" r="0.5" fill="#fff0c0"/>
+    <circle cx="790" cy="290" r="0.6" fill="#ffffff"/>
+    <circle cx="1020" cy="330" r="0.5" fill="#d0e0ff"/>
+    <circle cx="1250" cy="270" r="0.6" fill="#e0e8ff"/>
+    <circle cx="1480" cy="340" r="0.5" fill="#fff8e0"/>
+    <circle cx="60" cy="420" r="0.6" fill="#ffffff"/>
+    <circle cx="280" cy="460" r="0.5" fill="#c8d8ff"/>
+    <circle cx="500" cy="440" r="0.6" fill="#e8f0ff"/>
+    <circle cx="730" cy="480" r="0.5" fill="#fff0c0"/>
+    <circle cx="960" cy="460" r="0.6" fill="#ffffff"/>
+    <circle cx="1190" cy="500" r="0.5" fill="#d0e0ff"/>
+    <circle cx="1420" cy="480" r="0.6" fill="#e0e8ff"/>
+  </g>
+
+  <!-- Brighter / larger stars with stronger glow -->
+  <g filter="url(#starGlowStrong)">
+    <circle cx="160" cy="90" r="1.6" fill="#ffffff"/>
+    <circle cx="420" cy="55" r="1.4" fill="#fff8e0"/>
+    <circle cx="700" cy="120" r="1.7" fill="#e8f0ff"/>
+    <circle cx="950" cy="35" r="1.5" fill="#ffffff"/>
+    <circle cx="1280" cy="80" r="1.6" fill="#fff0c0"/>
+    <circle cx="1500" cy="130" r="1.3" fill="#c8d8ff"/>
+    <circle cx="80" cy="250" r="1.4" fill="#e0e8ff"/>
+    <circle cx="310" cy="320" r="1.5" fill="#ffffff"/>
+    <circle cx="580" cy="200" r="1.3" fill="#fff8e0"/>
+    <circle cx="860" cy="280" r="1.6" fill="#e8f0ff"/>
+    <circle cx="1140" cy="220" r="1.4" fill="#ffffff"/>
+    <circle cx="1410" cy="300" r="1.5" fill="#d0e0ff"/>
+    <circle cx="200" cy="480" r="1.3" fill="#fff0c0"/>
+    <circle cx="480" cy="530" r="1.6" fill="#e0e8ff"/>
+    <circle cx="760" cy="450" r="1.4" fill="#ffffff"/>
+    <circle cx="1040" cy="520" r="1.5" fill="#c8d8ff"/>
+    <circle cx="1320" cy="470" r="1.3" fill="#fff8e0"/>
+    <circle cx="1520" cy="550" r="1.6" fill="#e8f0ff"/>
+  </g>
+
+  <!-- Subtle nebula / dust for depth -->
+  <ellipse cx="900" cy="350" rx="600" ry="280" fill="#0a1020" opacity="0.35"/>
+  <ellipse cx="400" cy="200" rx="350" ry="180" fill="#0c1528" opacity="0.25"/>
+
+  <!-- ========== SOLAR SYSTEM BODIES (left → right) ========== -->
+
+  <!-- 1. THE SUN (partial, large on left edge) -->
+  <g filter="url(#sunGlow)">
+    <circle cx="-40" cy="350" r="280" fill="url(#sunCorona)" opacity="0.7"/>
+    <circle cx="-20" cy="350" r="210" fill="url(#sunCore)"/>
+    <!-- Surface detail / solar flares suggestion -->
+    <path d="M-180,220 Q-100,280 -160,340 Q-80,320 -140,400 Q-60,380 -120,460" 
+          fill="none" stroke="#ffcc66" stroke-width="8" opacity="0.35"/>
+    <path d="M-200,280 Q-110,310 -190,380 Q-90,360 -170,440" 
+          fill="none" stroke="#ffaa44" stroke-width="6" opacity="0.3"/>
+  </g>
+
+  <!-- 2. Small yellow body near sun (Ember Twin / close orbit) -->
+  <g transform="translate(195, 355)" filter="url(#planetGlow)">
+    <circle r="11" fill="url(#emberCore)"/>
+    <circle r="11" fill="none" stroke="#ffcc80" stroke-width="1.5" opacity="0.5"/>
+  </g>
+
+  <!-- 3. Hourglass Twins (tall vertical structure) -->
+  <g transform="translate(310, 350)" filter="url(#softGlow)">
+    <!-- Main body (Ash Twin style vertical) -->
+    <ellipse cx="0" cy="35" rx="22" ry="55" fill="url(#twinsBody)"/>
+    <!-- Top glowing cap -->
+    <ellipse cx="0" cy="-35" rx="28" ry="18" fill="url(#twinsTop)"/>
+    <!-- Middle ring / platform -->
+    <ellipse cx="0" cy="5" rx="32" ry="8" fill="#d08030" opacity="0.85"/>
+    <ellipse cx="0" cy="5" rx="32" ry="8" fill="none" stroke="#ffc060" stroke-width="1.5" opacity="0.6"/>
+    <!-- Lower ring -->
+    <ellipse cx="0" cy="45" rx="26" ry="7" fill="#a05018" opacity="0.8"/>
+    <!-- Small base detail -->
+    <ellipse cx="0" cy="70" rx="18" ry="10" fill="#6a3010"/>
+    <!-- Tiny glowing sand column suggestion -->
+    <rect x="-3" y="-25" width="6" height="40" rx="2" fill="#ffd080" opacity="0.7"/>
+  </g>
+
+  <!-- 4. Attlerock (small gray moon) -->
+  <g transform="translate(410, 365)" filter="url(#planetGlow)">
+    <circle r="9" fill="url(#attlerock)"/>
+    <circle cx="-2" cy="-2" r="2.5" fill="#8a8070" opacity="0.6"/>
+  </g>
+
+  <!-- 5. Timber Hearth (green with water) -->
+  <g transform="translate(490, 350)" filter="url(#planetGlow)">
+    <circle r="32" fill="url(#timberHearth)"/>
+    <!-- Ocean / crater suggestion -->
+    <ellipse cx="8" cy="6" rx="14" ry="10" fill="url(#timberOcean)" opacity="0.85"/>
+    <!-- Small land patches -->
+    <ellipse cx="-10" cy="-8" rx="9" ry="6" fill="#4a9a60" opacity="0.7"/>
+    <ellipse cx="12" cy="-12" rx="7" ry="5" fill="#3a8a50" opacity="0.6"/>
+    <!-- Atmosphere hint -->
+    <circle r="34" fill="none" stroke="#a0e0c0" stroke-width="2" opacity="0.25"/>
+  </g>
+
+  <!-- 6. Hollow's Lantern (small orange volcanic) -->
+  <g transform="translate(580, 340)" filter="url(#planetGlow)">
+    <circle r="10" fill="url(#lantern)"/>
+    <!-- Tiny flare -->
+    <circle cx="3" cy="-6" r="3" fill="#ffd080" opacity="0.8"/>
+  </g>
+
+  <!-- 7. Brittle Hollow (purple cratered) -->
+  <g transform="translate(660, 355)" filter="url(#planetGlow)">
+    <circle r="28" fill="url(#brittleHollow)"/>
+    <!-- Craters -->
+    <circle cx="-8" cy="-6" r="7" fill="#4a3a5a" opacity="0.7"/>
+    <circle cx="10" cy="4" r="5" fill="#3a2a4a" opacity="0.65"/>
+    <circle cx="-2" cy="12" r="4" fill="#5a4a6a" opacity="0.5"/>
+    <circle cx="6" cy="-12" r="3.5" fill="#4a3a5a" opacity="0.55"/>
+    <!-- Cracks suggestion -->
+    <path d="M-15,-5 Q-5,5 5,-8" fill="none" stroke="#2a1a3a" stroke-width="1.5" opacity="0.5"/>
+  </g>
+
+  <!-- 8. Quantum Moon (small white/gray) -->
+  <g transform="translate(740, 400)" filter="url(#planetGlow)">
+    <circle r="11" fill="url(#quantumMoon)"/>
+    <circle r="11" fill="none" stroke="#e0e0f0" stroke-width="1" opacity="0.4"/>
+  </g>
+
+  <!-- 9. Probe Tracking Module / small structure (yellow tower) -->
+  <g transform="translate(800, 330)" filter="url(#softGlow)">
+    <!-- Tower body -->
+    <rect x="-4" y="-18" width="8" height="36" rx="2" fill="#d0a030"/>
+    <!-- Top dish / antenna -->
+    <ellipse cx="0" cy="-22" rx="10" ry="5" fill="#e8c050"/>
+    <rect x="-1.5" y="-30" width="3" height="10" fill="#c09020"/>
+    <!-- Base -->
+    <ellipse cx="0" cy="18" rx="8" ry="4" fill="#a07018"/>
+  </g>
+
+  <!-- 10. Giant's Deep (large teal with bands) -->
+  <g transform="translate(920, 350)" filter="url(#planetGlow)">
+    <circle r="48" fill="url(#giantsDeep)"/>
+    <!-- Atmospheric bands -->
+    <ellipse cx="0" cy="-12" rx="46" ry="12" fill="url(#giantsBands)" opacity="0.55"/>
+    <ellipse cx="0" cy="8" rx="45" ry="10" fill="#0a6a58" opacity="0.4"/>
+    <ellipse cx="0" cy="22" rx="42" ry="8" fill="#1a8a70" opacity="0.35"/>
+    <!-- Small eye / vortex suggestion -->
+    <ellipse cx="12" cy="5" rx="10" ry="7" fill="#0a4a40" opacity="0.5"/>
+    <!-- Atmosphere -->
+    <circle r="51" fill="none" stroke="#60d0b8" stroke-width="2.5" opacity="0.2"/>
+  </g>
+
+  <!-- 11. Dark Bramble (spiky blue-ish mass) -->
+  <g transform="translate(1100, 355)" filter="url(#softGlow)">
+    <!-- Core -->
+    <circle r="32" fill="url(#darkBramble)"/>
+    <!-- Spikes / thorns (simplified) -->
+    <path d="M-28,-10 L-48,-25 L-22,-18 Z" fill="#3a5a7a"/>
+    <path d="M-20,-28 L-30,-50 L-8,-30 Z" fill="#4a6a8a"/>
+    <path d="M10,-30 L18,-52 L22,-28 Z" fill="#3a5a7a"/>
+    <path d="M25,-15 L48,-22 L28,-5 Z" fill="#2a4a6a"/>
+    <path d="M28,10 L50,5 L30,20 Z" fill="#3a5a7a"/>
+    <path d="M15,28 L22,50 L5,32 Z" fill="#2a4a6a"/>
+    <path d="M-15,25 L-25,48 L-5,30 Z" fill="#4a6a8a"/>
+    <path d="M-28,5 L-50,12 L-30,18 Z" fill="#3a5a7a"/>
+    <!-- Inner dark -->
+    <circle r="18" fill="#0a1525" opacity="0.6"/>
+  </g>
+
+  <!-- 12. Distant small bodies (Quantum Moon alternate? + Eye of the Universe) -->
+  <g transform="translate(1240, 360)" filter="url(#planetGlow)">
+    <circle r="6" fill="#c0c8d8"/>
+  </g>
+  <g transform="translate(1300, 370)" filter="url(#starGlowStrong)">
+    <circle r="4" fill="#e8d0a0"/>
+    <circle r="7" fill="#ffcc66" opacity="0.25"/>
+  </g>
+  <g transform="translate(1360, 355)" filter="url(#planetGlow)">
+    <circle r="3.5" fill="#a0a8b8"/>
+  </g>
+
+  <!-- Tiny distant stars / dust near the end -->
+  <g filter="url(#starGlow)" opacity="0.7">
+    <circle cx="1420" cy="340" r="1.2" fill="#ffffff"/>
+    <circle cx="1470" cy="380" r="0.9" fill="#e0e8ff"/>
+    <circle cx="1510" cy="320" r="1.0" fill="#fff8e0"/>
+    <circle cx="1550" cy="360" r="0.8" fill="#c8d8ff"/>
+  </g>
+
+  <!-- Soft vignette on edges for nicer background blend -->
+  <rect width="1600" height="700" fill="url(#vignette)" opacity="0.4"/>
+</svg>
