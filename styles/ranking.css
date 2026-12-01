@@ -8,6 +8,7 @@ body {
     padding: 0;
     font-family: "Trebuchet MS", "Lucida Sans Unicode",
                  "Lucida Sans", sans-serif;
+}
 .ranking-secao  {
     background-color: rgb(41, 40, 55);
     
@@ -1514,12 +1515,14 @@ footer {
     50% {
         transform: translateY(-10px) rotate(3deg);
     }
-}
+
 
     50% {
         transform: translateY(-10px) rotate(3deg);
+    }
+    }
     /* ------- GTA San Andreas -------- */
-
+    
 .jogo-item-gta .jogo-capa {
     width: 300px;
     height: auto;
@@ -3153,9 +3156,4 @@ footer {
         height: 150px;
     }
 }
-
-
-
-
-
 
