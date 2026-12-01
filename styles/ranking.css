@@ -1359,6 +1359,54 @@
     margin: 0 0 0 10px;
 }
 
+.jogo-item-gta {
+    background-color: #29251d;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(20, 20, 17, 0.82) 0%,
+            rgba(20, 20, 17, 0.60) 45%,
+            rgba(20, 20, 17, 0.30) 100%
+        ),
+        url("https://i.pinimg.com/736x/7b/fc/d1/7bfcd1348466b3b4f7ad18c08a0c20d4.jpg");
+
+    background-size: cover;
+    background-position: right center;
+    background-repeat: no-repeat;
+    
+    color: aliceblue;
+}
+
+.jogo-item-gta {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #29251d;
+}
+
+.jogo-item-gta::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(20, 20, 17, 0.82),
+            rgba(20, 20, 17, 0.30)
+        ),
+        url("https://i.pinimg.com/736x/7b/fc/d1/7bfcd1348466b3b4f7ad18c08a0c20d4.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    transform: scaleX(-1);
+}
+
+
 
 
 
