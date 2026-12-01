@@ -1,0 +1,410 @@
+
+/* ==========================================
+   GAME PRESS - IDENTIDADE VISUAL - 1/12/26
+========================================== */
+
+:root {
+    --fundo: #101116;
+    --painel: #191923;
+    --card: #211e2b;
+    --rosa: #ff315a;
+    --rosa-escuro: #a71938;
+    --amarelo: #ffd600;
+    --roxo: #a88bff;
+    --texto: #f5f3f8;
+    --cinza: #aaa6b5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--fundo);
+    color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+
+/* ==========================================
+   CABEÇALHO
+========================================== */
+
+.cabecalho {
+    position: relative;
+    text-align: center;
+
+    padding: 55px 20px 45px;
+
+    background:
+        radial-gradient(circle at 15% 30%, #592052 0, transparent 35%),
+        radial-gradient(circle at 85% 70%, #29205b 0, transparent 35%),
+        #17121f;
+
+    border-bottom: 4px solid var(--rosa);
+
+    overflow: hidden;
+}
+
+/* Detalhe decorativo */
+
+.cabecalho::before {
+    content: "PRESS START // GAME NEWS";
+
+    position: absolute;
+    top: 15px;
+    left: 20px;
+
+    color: #ffffff20;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.cabecalho h1 {
+    font-size: clamp(32px, 5vw, 58px);
+    font-weight: 1000;
+    letter-spacing: 5px;
+
+    color: var(--texto);
+
+    text-transform: uppercase;
+
+    text-shadow:
+        4px 4px 0 var(--rosa-escuro),
+        0 0 25px #ff315a40;
+}
+
+.cabecalho .categoria {
+    display: block;
+
+    margin-top: 12px;
+
+    color: var(--amarelo);
+    font-size: 13px;
+    font-weight: bold;
+
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+
+/* ==========================================
+   CONTEÚDO PRINCIPAL
+========================================== */
+
+main {
+    max-width: 1250px;
+    width: 90%;
+
+    margin: 55px auto;
+    padding: 35px;
+
+    background: var(--painel);
+
+    border-top: 5px solid var(--amarelo);
+    border-left: 5px solid var(--rosa);
+
+    box-shadow: 12px 12px 0 #00000050;
+}
+
+
+/* ==========================================
+   TÍTULO DA SEÇÃO
+========================================== */
+
+.noticias h2 {
+    font-size: clamp(27px, 4vw, 40px);
+    font-weight: 900;
+
+    margin-bottom: 12px;
+
+    color: var(--texto);
+    letter-spacing: -1px;
+}
+
+.noticias h2::before {
+    content: "NEWS / ";
+
+    color: var(--rosa);
+    font-size: 14px;
+    letter-spacing: 3px;
+    vertical-align: middle;
+}
+
+.noticias::before {
+    content: "AS NOVIDADES QUE ESTÃO MOVIMENTANDO O MUNDO GAMER";
+
+    display: block;
+
+    color: var(--roxo);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+}
+
+
+/* ==========================================
+   GRADE DE NOTÍCIAS
+========================================== */
+
+.lista-noticias {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+
+    margin-top: 35px;
+}
+
+
+/* ==========================================
+   CARDS
+========================================== */
+
+.card-noticia {
+    position: relative;
+
+    background: var(--card);
+
+    padding: 25px;
+
+    border: 1px solid #393344;
+    border-radius: 4px;
+
+    overflow: hidden;
+
+    transition: 0.3s ease;
+}
+
+/* Linha decorativa */
+
+.card-noticia::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    height: 4px;
+    width: 0;
+
+    background: var(--rosa);
+
+    transition: 0.3s ease;
+}
+
+.card-noticia:hover {
+    transform: translateY(-7px);
+
+    border-color: var(--rosa);
+
+    box-shadow: 0 12px 30px #ff315a20;
+}
+
+.card-noticia:hover::before {
+    width: 100%;
+}
+
+
+/* ==========================================
+   PRIMEIRA NOTÍCIA EM DESTAQUE
+========================================== */
+
+.card-noticia:first-child {
+    grid-column: 1 / -1;
+
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+
+    align-items: center;
+    gap: 30px;
+
+    padding: 30px;
+}
+
+.card-noticia:first-child img {
+    height: 280px;
+}
+
+
+/* ==========================================
+   IMAGENS
+========================================== */
+
+.card-noticia img {
+    width: 100%;
+    height: 190px;
+
+    object-fit: cover;
+
+    border-radius: 3px;
+
+    margin-bottom: 20px;
+
+    filter: saturate(0.9);
+
+    transition: 0.4s;
+}
+
+.card-noticia:hover img {
+    filter: saturate(1.3);
+    transform: scale(1.02);
+}
+
+
+/* ==========================================
+   CATEGORIAS
+========================================== */
+
+.card-noticia span {
+    display: inline-block;
+
+    background: #ff315a20;
+    color: var(--rosa);
+
+    border-left: 3px solid var(--rosa);
+
+    padding: 7px 12px;
+
+    font-size: 11px;
+    font-weight: 900;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    margin-bottom: 16px;
+}
+
+
+/* ==========================================
+   TÍTULOS
+========================================== */
+
+.card-noticia h3 {
+    color: var(--texto);
+
+    font-size: 23px;
+    line-height: 1.3;
+
+    font-weight: 900;
+
+    margin-bottom: 13px;
+}
+
+.card-noticia:first-child h3 {
+    font-size: 32px;
+}
+
+.card-noticia h3:hover {
+    color: var(--amarelo);
+}
+
+
+/* ==========================================
+   RESUMOS
+========================================== */
+
+.card-noticia p {
+    color: var(--cinza);
+
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   LINKS
+========================================== */
+
+.card-noticia a {
+    display: inline-block;
+
+    color: var(--amarelo);
+
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    margin-top: 20px;
+
+    transition: 0.2s;
+}
+
+.card-noticia a:hover {
+    color: var(--rosa);
+    transform: translateX(5px);
+}
+
+
+/* ==========================================
+   RODAPÉ
+========================================== */
+
+.rodape {
+    background: #17121f;
+
+    border-top: 3px solid var(--rosa);
+
+    padding: 35px 15px;
+
+    text-align: center;
+
+    color: var(--cinza);
+    font-size: 13px;
+
+    letter-spacing: 1px;
+}
+
+.linha-rodape {
+    display: none;
+}
+
+
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .cabecalho {
+        padding: 45px 15px;
+    }
+
+    .cabecalho h1 {
+        letter-spacing: 2px;
+    }
+
+    main {
+        width: 94%;
+        padding: 20px;
+        margin: 30px auto;
+    }
+
+    .lista-noticias {
+        grid-template-columns: 1fr;
+    }
+
+    .card-noticia:first-child {
+        grid-column: auto;
+        display: block;
+    }
+
+    .card-noticia:first-child img {
+        height: 200px;
+    }
+
+    .card-noticia:first-child h3 {
+        font-size: 25px;
+    }
+
+}
