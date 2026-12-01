@@ -1,16 +1,43 @@
 
  /* Cabeçalho */
 
-.ranking-secao  {
-    background-color: rgb(41, 40, 55);
-    
+/* Base da página: mesmas cores e fonte da página inicial */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #222021;
+    color: #fff;
+    font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Sans", sans-serif;
+}
+
+.ranking-principal {
+    padding: 20px 10px 10px;
+}
+
+.ranking-secao {
+    background-color: transparent;
 }
 
 .ranking-titulo {
+    margin: 0 0 30px;
     text-align: center;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Sans", sans-serif;
     font-size: 32pt;
-    color: blue;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #ff0055;
+    text-shadow: 0 0 18px rgba(255, 0, 85, 0.6);
+}
+
+/* Traço amarelo embaixo do título (mesmo amarelo do outline da página inicial) */
+.ranking-titulo::after {
+    content: "";
+    display: block;
+    width: 120px;
+    height: 4px;
+    margin: 12px auto 0;
+    background-color: #ffcc00;
+    border-radius: 2px;
 }
 
 .jogo-capa {
@@ -202,15 +229,15 @@
 }
 
 /* Interação ao passar o mouse */
-.jogo-item-zelda .jogo-topo:has(::after:hover)::before,
+
 .jogo-item-zelda .jogo-topo:hover::before {
     opacity: 1;
     transform: scale(1.18);
 }
 
 .jogo-item-zelda .jogo-topo::after::hover {
-    animation-play-state: paused;
-    transform: translateY(-6px) scale(1.1) rotateY(180deg);
+    animation: none;
+     transform: translateY(-6px) scale(1.1) rotateY(180deg);
     filter:
         drop-shadow(0 14px 18px rgba(0, 0, 0, 0.8))
         drop-shadow(0 0 22px rgba(255, 223, 95, 0.9))
@@ -695,7 +722,7 @@
 }
 
 .jogo-item-mario .jogo-topo:hover::after {
-    animation-play-state: paused;
+    animation-play-state: none;
     transform: translateY(-8px) scale(1.12) rotateY(180deg);
     filter:
         drop-shadow(0 12px 16px rgba(0, 0, 0, 0.65))
@@ -893,6 +920,23 @@
 .jogo-item-outer-wilds .jogo-resumo {
     position: relative;
     z-index: 1;
+}
+   /* Sol: reage ao mouse e ao clique */
+
+.jogo-item-outer-wilds .jogo-topo::after {
+    pointer-events: auto;
+    cursor: pointer;
+    transition: scale 0.3s ease, box-shadow 0.3s ease;
+}
+
+.jogo-item-outer-wilds .jogo-topo:hover::after {
+    scale: 1.08;
+    box-shadow: 0 0 45px 10px rgba(255, 170, 60, 0.75);
+}
+
+.jogo-item-outer-wilds .jogo-topo:active::after {
+    scale: 0.93;
+    box-shadow: 0 0 70px 18px rgba(255, 235, 200, 0.9);
 }
 
     /* fases do sol até explosão */
@@ -2155,6 +2199,32 @@
     .jogo-item-hl2 .jogo-topo::before {
         width: 150px;
         height: 150px;
+    }
+
+    .jogo-item-skyrim .jogo-topo::before,
+    .jogo-item-skyrim .jogo-topo::after {
+        width: 110px;
+        height: 110px;
+    }
+
+    .jogo-item-cs .jogo-topo::after {
+        width: 110px;
+        height: 110px;
+    }
+
+    .jogo-item-cs .jogo-topo::before {
+        width: 140px;
+        height: 140px;
+    }
+
+    .jogo-item-outer-wilds .jogo-topo::after {
+        width: 100px;
+        height: 100px;
+    }
+
+    .jogo-item-outer-wilds .jogo-topo::before {
+        width: 160px;
+        height: 160px;
     }
 }
 
