@@ -163,6 +163,27 @@ body {
 .mostrar-mais.ativo {
   display: block;
 }
+.rodape {
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 40px;
+  border-top: 1px solid #ccc;
+  color: #888;
+  font-size: 14px;
+}
+
+.rodape a {
+  color: #6c63ff;
+  text-decoration: none;
+}
+
+.rodape a:hover {
+  text-decoration: underline;
+}
+
+.rodape p {
+  margin: 5px 0;
+}
 
 /* ===== RESPONSIVIDADE ===== */
 
