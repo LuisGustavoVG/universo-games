@@ -32,8 +32,121 @@ body {
     font-size: 13pt;
     padding: 0;
     margin: 0;
+/* Configurações gerais de toda a página */
+body {
+  background-color: #222021;
+  margin: 0;
+  padding: 0;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Sans", sans-serif;
 }
+/* Estrutura principal do banner */
+.banner {
+  width: 100%;
+  height: 200px;
+  position: relative;
+  overflow: hidden;
+}
+.banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.65);
+}
+/* Posicionamento do título sobre a imagem do banner e estilização*/
+.titulo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.titulo h1 {
+  margin: 0;
+  font-size: 38px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #f0e6d2;
 
+  text-shadow:
+    0 3px 0 #991b26,
+    0 5px 0 #141212;
+}
+.titulo p {
+  margin: 6px 0 0 0;
+  font-size: 16px;
+  font-weight: bold;
+  color: #f0e6d2;
+  text-shadow:
+    0 2px 4px #000000,
+    0 0 8px #000000;
+}
+/* Container que organiza o menu lateral e o conteúdo principal */
+.conteudo {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  padding: 5px;
+  text-align: left;
+  vertical-align: top;
+}
+/* Área lateral de navegação */
+aside {
+  flex: 1;
+  padding: 15px;
+}
+aside ul {
+  list-style: none;
+  padding: 0 15px;
+  margin: 0;
+}
+aside ul li {
+  margin-bottom: 16px;
+}
+aside a {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-decoration: none;
+  text-align: center;
+  color: #f0e6d2;
+  background-color: #ff4757;
+  padding: 14px 8px;
+  border: 3px solid #590d15;
+  border-radius: 6px;
+  box-shadow: 0 5px 0 #991b26;
+  transition: all 0.1s ease;
+  outline: none;
+}
+aside a:hover {
+  background-color: #ff6b81;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 0 #991b26;
+}
+aside a:active {
+  transform: translateY(5px);
+  box-shadow: 0 0 0 #991b26;
+}
+/* Área principal de conteúdo */
+main {
+  flex: 5;
+  padding: 2% 0;
+}
+/* Área de exibição das páginas internas */
+iframe {
+  width: 96%;
+  height: 600px;
+  background-color: #000;
+  display: block;
+  border: 10px solid #ff0055;
+
+  outline: 4px solid #ffcc00;
+  outline-offset: 15px;
+
+  box-shadow: 0 0 25px #ff0055;
+}
+/* Rodapé da página */
 footer {
     background-color: #292055;
     color: #ff4757;
@@ -1675,4 +1788,14 @@ footer {
         width: 150px;
         height: 150px;
     }
+}
+  background-color: #292055;
+  color: #f0e6d2;
+  margin-bottom: 5px;
+  padding: 10px;
+  text-align: center;
+  font-size: 12px;
+}
+footer p {
+  margin: 0;
 }
