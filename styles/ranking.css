@@ -1357,6 +1357,7 @@
     letter-spacing: 2px;
     font-size: 26pt;
     margin: 0 0 0 10px;
+    
 }
 
 .jogo-item-gta {
@@ -1383,6 +1384,22 @@
     isolation: isolate;
     overflow: hidden;
     background: #29251d;
+
+    width: min(1260px, calc(100% - 20px));
+    box-sizing: border-box;
+    margin: 0 0 28px 0;
+    padding: 46px 52px 60px 52px;
+
+    border: 12px solid;
+    border-image: repeating-linear-gradient(
+        45deg,
+        #f58a1f 0 16px,
+        #1b1b1b 16px 32px
+    ) 12;
+
+    box-shadow:
+        inset 0 0 0 3px #0e0e0c,
+        0 10px 24px rgba(0, 0, 0, 0.55);
 }
 
 .jogo-item-gta::before {
@@ -1405,6 +1422,125 @@
 
     transform: scaleX(-1);
 }
+
+.jogo-item-gta .jogo-curiosidades {
+    padding: 14px 18px;
+    border-left: 5px solid #f58a1f;
+    background-color: rgba(14, 14, 12, 0.6);
+    line-height: 1.6;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+.jogo-item-gta .jogo-curiosidades::before {
+    content: "";
+    display: block;
+    height: 4px;
+    margin-bottom: 12px;
+    background: repeating-linear-gradient(
+        90deg,
+        #f5c518 0 18px,
+        transparent 18px 32px
+    );
+}
+
+.jogo-item-gta .jogo-topo {
+    position: relative;
+}
+
+/* Brilho que fica atrás da estrela */
+.jogo-item-gta .jogo-topo::before {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(255, 40, 40, 0.45) 0%,
+        rgba(255, 40, 40, 0.15) 50%,
+        transparent 72%
+    );
+
+    opacity: 0;
+    transform: scale(0.8);
+    transition: opacity 0.35s ease, transform 0.45s ease;
+    pointer-events: none;
+}
+
+/* A estrela */
+.jogo-item-gta .jogo-topo::after {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+
+    width: 155px;
+    height: 155px;
+    cursor: pointer;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cdefs%3E%3ClinearGradient id='ouro' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23fff3a8'/%3E%3Cstop offset='.5' stop-color='%23f5c518'/%3E%3Cstop offset='1' stop-color='%23b8860b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpolygon points='80,18 95.9,62.2 142.8,63.6 105.7,92.3 118.8,137.4 80,111 41.2,137.4 54.3,92.3 17.2,63.6 64.1,62.2' fill='url(%23ouro)' stroke='%23201400' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    filter:
+        drop-shadow(0 8px 10px rgba(0, 0, 0, 0.6))
+        drop-shadow(0 0 10px rgba(245, 197, 24, 0.5));
+
+    animation: gta-estrela-flutuar 3s ease-in-out infinite;
+    transition: transform 0.45s ease;
+}
+
+/* Mouse em cima: a estrela vira sirene (vermelho e azul) */
+.jogo-item-gta .jogo-topo:hover::before {
+    opacity: 1;
+    transform: scale(1.2);
+    animation: gta-brilho-sirene 0.7s steps(1) infinite;
+}
+
+.jogo-item-gta .jogo-topo:hover::after {
+    transform: scale(1.15) rotate(12deg);
+    animation: gta-estrela-sirene 0.7s steps(1) infinite;
+}
+
+/* Clique: a estrela dá um pulinho */
+.jogo-item-gta .jogo-topo:active::after {
+    transform: scale(0.95) rotate(-8deg);
+}
+
+@keyframes gta-estrela-flutuar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+@keyframes gta-estrela-sirene {
+    0%, 100% {
+        filter:
+            drop-shadow(0 8px 10px rgba(0, 0, 0, 0.6))
+            drop-shadow(0 0 22px rgba(255, 40, 40, 1));
+    }
+    50% {
+        filter:
+            drop-shadow(0 8px 10px rgba(0, 0, 0, 0.6))
+            drop-shadow(0 0 22px rgba(40, 110, 255, 1));
+    }
+}
+
+/* O brilho vermelho vira azul girando a cor */
+@keyframes gta-brilho-sirene {
+    0%, 100% { filter: hue-rotate(0deg); }
+    50% { filter: hue-rotate(220deg); }
+}
+
+
+/* ------- Half-Life 2 ------- */
+
+
 
 
 
@@ -1467,6 +1603,16 @@
     .jogo-item-bg .jogo-topo::after {
     width: 110px;
     height: 110px;
+    }
+
+    .jogo-item-gta .jogo-topo::after {
+        width: 110px;
+        height: 110px;
+    }
+
+    .jogo-item-gta .jogo-topo::before {
+        width: 150px;
+        height: 150px;
     }
 }
 
