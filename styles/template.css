@@ -1,3 +1,37 @@
+/* ==========================================================================
+   1. IDENTIDADE VISUAL GERAL DO SITE
+   ========================================================================== */
+
+body {
+    background-color: #222021;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Sans", sans-serif;
+}
+
+.ranking-secao {
+    background-color: transparent;
+    padding: 25px 0 40px;
+}
+
+.ranking-titulo {
+    color: #fff;
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 32pt;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 3px 3px 0 #991b26;
+    margin: 20px 0 40px;
+}
+
+.ranking-lista {
+    list-style: none;
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 13pt;
+    padding: 0;
+    margin: 0;
 /* Configurações gerais de toda a página */
 body {
   background-color: #222021;
@@ -114,6 +148,1647 @@ iframe {
 }
 /* Rodapé da página */
 footer {
+    background-color: #292055;
+    color: #ff4757;
+    margin: 30px 0 0;
+    padding: 18px;
+    text-align: center;
+    font-size: 12px;
+    border-top: 3px solid #590d15;
+}
+
+/* ==========================================================================
+   2. BASE COMUM DOS CARDS DE JOGO
+   ========================================================================== */
+
+.jogo-item {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    box-sizing: border-box;
+    width: min(1260px, calc(100% - 20px));
+    margin: 0 auto 28px;
+    padding: 46px 52px 56px;
+}
+
+.jogo-item > article,
+.jogo-item > * {
+    position: relative;
+    z-index: 1;
+}
+
+.jogo-titulo {
+    margin: 0 0 0 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 26pt;
+}
+
+.jogo-topo {
+    position: relative;
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr) 200px;
+    align-items: start;
+    gap: 28px;
+    margin-top: 20px;
+}
+
+.jogo-capa {
+    width: 300px;
+    height: auto;
+    margin-left: 10px;
+    position: relative;
+    z-index: 1;
+}
+
+.jogo-resumo {
+    min-width: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.jogo-nota {
+    width: fit-content;
+    padding: 14px 28px;
+    margin: 10px 0 0;
+    background-color: aqua;
+    border: 3px solid rgb(36, 68, 128);
+    border-radius: 10px;
+    font-size: 16pt;
+    font-weight: 700;
+    color: #000;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.jogo-curiosidades {
+    margin: 22px 0 0;
+    padding: 14px 18px;
+    font-size: 14pt;
+    line-height: 1.6;
+}
+
+.jogo-impacto {
+    margin: 22px 0 0 10px;
+    padding: 14px 18px;
+    text-align: left;
+    font-size: 14.5pt;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   3. #1 THE LEGEND OF ZELDA: OCARINA OF TIME
+   ========================================================================== */
+
+.jogo-item-zelda {
+    overflow: visible; /* Permite que o emblema da Triforce no topo ultrapasse a borda */
+    padding: 70px 56px 34px;
+    color: aliceblue;
+    background-color: rgb(30, 51, 37);
+    background-image:
+        conic-gradient(from 160deg at 25% -15%,
+            transparent 0 4deg,
+            rgba(255, 236, 160, 0.14) 4deg 8deg,
+            transparent 8deg 15deg,
+            rgba(255, 236, 160, 0.11) 15deg 18deg,
+            transparent 18deg 25deg,
+            rgba(255, 236, 160, 0.08) 26deg 28deg,
+            transparent 28deg),
+        linear-gradient(0deg, rgba(80, 125, 45, 0.6), transparent 25%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='80'%3E%3Crect x='0' y='0' width='80' height='40' fill='white' fill-opacity='0.05'/%3E%3Crect x='40' y='40' width='80' height='40' fill='white' fill-opacity='0.07'/%3E%3Cpath d='M1 2H79M81 2H159M41 42H119M121 42H160M0 42H39' stroke='white' stroke-opacity='0.08' stroke-width='2' fill='none'/%3E%3Cpath d='M0 0H160M0 40H160M0 80H160M0 0V40M80 0V40M40 40V80M120 40V80' stroke='%23091410' stroke-width='3' fill='none'/%3E%3C/svg%3E");
+    background-size: auto, auto, 200px 200px, 160px 80px;
+    box-shadow:
+        inset 0 0 55px rgba(0, 0, 0, 0.72),
+        0 10px 22px rgba(0, 0, 0, 0.6);
+}
+
+/* Moldura de pedra, musgo e pilares */
+.jogo-item-zelda::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 2;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 500' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.065' numOctaves='4' seed='29' result='n'/%3E%3CfeColorMatrix type='matrix' values='0.25 0 0 0 0.14  0 0.28 0 0 0.15  0 0 0.18 0 0.08  0 0 0 0.55 0' in='n' result='c'/%3E%3CfeComposite operator='in' in='c' in2='SourceGraphic' result='t'/%3E%3CfeBlend mode='multiply' in='SourceGraphic' in2='t'/%3E%3C/filter%3E%3ClinearGradient id='topStone' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23838a56'/%3E%3Cstop offset='25%25' stop-color='%2363683e'/%3E%3Cstop offset='78%25' stop-color='%23434729'/%3E%3Cstop offset='100%25' stop-color='%23252816'/%3E%3C/linearGradient%3E%3ClinearGradient id='mossGrad' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%237c9b38'/%3E%3Cstop offset='65%25' stop-color='%234f6922'/%3E%3Cstop offset='100%25' stop-color='%232e4012'/%3E%3C/linearGradient%3E%3ClinearGradient id='p' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%234a4839'/%3E%3Cstop offset='32%25' stop-color='%237c775f'/%3E%3Cstop offset='72%25' stop-color='%235d5946'/%3E%3Cstop offset='100%25' stop-color='%232f2d22'/%3E%3C/linearGradient%3E%3ClinearGradient id='d' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23e8c45a'/%3E%3Cstop offset='55%25' stop-color='%23b58b25'/%3E%3Cstop offset='100%25' stop-color='%23684c0f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='2' y='2' width='996' height='496' rx='4' fill='none' stroke='%2312160e' stroke-width='4'/%3E%3Cg filter='url(%23g)'%3E%3Crect x='14' y='5' width='972' height='28' fill='url(%23topStone)' stroke='%23181b10' stroke-width='2'/%3E%3Cpath d='M120,5 L124,33 M245,5 L242,21 L248,33 M755,5 L752,21 L758,33 M880,5 L876,33' stroke='%231b1e11' stroke-width='2.5' fill='none'/%3E%3Cpath d='M122,5 L126,33 M247,5 L244,21 L250,33 M757,5 L754,21 L760,33 M882,5 L878,33' stroke='%239aa16b' stroke-width='1' opacity='0.45' fill='none'/%3E%3Cline x1='14' y1='7' x2='986' y2='7' stroke='%23aeb579' stroke-width='1.5' opacity='0.55'/%3E%3Cline x1='14' y1='31' x2='986' y2='31' stroke='%2312140b' stroke-width='2'/%3E%3Cpath d='M36,6 C52,6 58,13 74,12 C88,11 96,19 112,17 C118,16 121,10 124,6 Z' fill='url(%23mossGrad)' opacity='0.88'/%3E%3Cpath d='M135,6 C152,7 166,15 186,12 C202,10 215,20 234,16 C240,15 243,9 246,6 Z' fill='url(%23mossGrad)' opacity='0.82'/%3E%3Cpath d='M260,6 C285,7 308,14 335,10 L335,6 Z' fill='url(%23mossGrad)' opacity='0.78'/%3E%3Cpath d='M665,6 C692,10 715,14 740,7 L740,6 Z' fill='url(%23mossGrad)' opacity='0.78'/%3E%3Cpath d='M756,6 C772,12 788,19 808,14 C828,9 846,16 868,8 L868,6 Z' fill='url(%23mossGrad)' opacity='0.85'/%3E%3Cpath d='M882,6 C898,14 916,18 936,12 C948,8 956,12 962,6 Z' fill='url(%23mossGrad)' opacity='0.88'/%3E%3Cpath d='M42,24 C56,22 68,28 84,26 C96,24 106,30 118,27 L118,32 L42,32 Z' fill='%233d5419' opacity='0.75'/%3E%3Cpath d='M882,27 C896,30 908,24 922,26 C936,28 946,23 958,25 L958,32 L882,32 Z' fill='%233d5419' opacity='0.75'/%3E%3C/g%3E%3Cg filter='url(%23g)'%3E%3Crect x='14' y='476' width='972' height='18' fill='%23464437' stroke='%23181912' stroke-width='2'/%3E%3Cline x1='14' y1='479' x2='986' y2='479' stroke='%237a7662' stroke-width='1.5' opacity='0.5'/%3E%3C/g%3E%3Cg filter='url(%23g)'%3E%3Crect x='4' y='4' width='38' height='24' rx='2' fill='url(%23p)' stroke='%231a1913' stroke-width='2'/%3E%3Crect x='8' y='28' width='30' height='444' fill='url(%23p)' stroke='%231a1913' stroke-width='2'/%3E%3Crect x='13' y='36' width='20' height='428' fill='%233a382d' stroke='%23858068' stroke-width='1'/%3E%3Cg stroke='%23968f73' stroke-width='1.4' fill='none' opacity='0.75'%3E%3Cpolygon points='23,55 30,75 23,95 16,75'/%3E%3Ccircle cx='23' cy='75' r='3'/%3E%3Cpath d='M17,115 L29,115 L23,130 Z'/%3E%3Crect x='17' y='150' width='12' height='24' rx='2'/%3E%3Cpolygon points='23,200 30,220 23,240 16,220'/%3E%3Cpath d='M17,265 L29,265 L23,280 Z'/%3E%3Crect x='17' y='300' width='12' height='24' rx='2'/%3E%3Cpolygon points='23,350 30,370 23,390 16,370'/%3E%3Cpath d='M17,415 L29,415 L23,435 Z'/%3E%3C/g%3E%3Crect x='4' y='472' width='38' height='24' rx='2' fill='url(%23p)' stroke='%231a1913' stroke-width='2'/%3E%3C/g%3E%3Cg filter='url(%23g)'%3E%3Crect x='958' y='4' width='38' height='24' rx='2' fill='url(%23p)' stroke='%231a1913' stroke-width='2'/%3E%3Crect x='962' y='28' width='30' height='444' fill='url(%23p)' stroke='%231a1913' stroke-width='2'/%3E%3Crect x='967' y='36' width='20' height='428' fill='%233a382d' stroke='%23858068' stroke-width='1'/%3E%3Cg stroke='%23968f73' stroke-width='1.4' fill='none' opacity='0.75'%3E%3Cpolygon points='977,55 984,75 977,95 970,75'/%3E%3Ccircle cx='977' cy='75' r='3'/%3E%3Cpath d='M971,115 L983,115 L977,130 Z'/%3E%3Crect x='971' y='150' width='12' height='24' rx='2'/%3E%3Cpolygon points='977,200 984,220 977,240 970,220'/%3E%3Cpath d='M971,265 L983,265 L977,280 Z'/%3E%3Crect x='971' y='300' width='12' height='24' rx='2'/%3E%3Cpolygon points='977,350 984,370 977,390 970,370'/%3E%3Cpath d='M971,415 L983,415 L977,435 Z'/%3E%3C/g%3E%3Crect x='958' y='472' width='38' height='24' rx='2' fill='url(%23p)' stroke='%231a1913' stroke-width='2'/%3E%3C/g%3E%3Cpath d='M330,5 L670,5 L652,31 L348,31 Z' fill='%23272a19' stroke='%2314160d' stroke-width='2'/%3E%3Cline x1='342' y1='11' x2='432' y2='11' stroke='url(%23d)' stroke-width='3'/%3E%3Cline x1='350' y1='21' x2='424' y2='21' stroke='url(%23d)' stroke-width='2.5'/%3E%3Cline x1='568' y1='11' x2='658' y2='11' stroke='url(%23d)' stroke-width='3'/%3E%3Cline x1='576' y1='21' x2='650' y2='21' stroke='url(%23d)' stroke-width='2.5'/%3E%3C/svg%3E");
+}
+
+/* Emblema da Triforce com asas centralizado no topo */
+.jogo-item-zelda::after {
+    content: "";
+    position: absolute;
+    top: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 190px;
+    height: 58px;
+    pointer-events: none;
+    z-index: 3;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.75));
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 54'%3E%3Cdefs%3E%3ClinearGradient id='t' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23f7dc79'/%3E%3Cstop offset='55%25' stop-color='%23c99b2e'/%3E%3Cstop offset='100%25' stop-color='%237c5b12'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpolygon points='20,4 160,4 144,44 36,44' fill='%232b2d1f' stroke='%2312140c' stroke-width='2.5'/%3E%3Cpolygon points='30,13 68,13 62,20 36,20' fill='url(%23t)' stroke='%232b1f06' stroke-width='1'/%3E%3Cpolygon points='39,24 64,24 59,31 44,31' fill='url(%23t)' stroke='%232b1f06' stroke-width='1'/%3E%3Cpolygon points='150,13 112,13 118,20 144,20' fill='url(%23t)' stroke='%232b1f06' stroke-width='1'/%3E%3Cpolygon points='141,24 116,24 121,31 136,31' fill='url(%23t)' stroke='%232b1f06' stroke-width='1'/%3E%3Cpolygon points='90,8 100,24 80,24' fill='url(%23t)' stroke='%232b1f06' stroke-width='1.2'/%3E%3Cpolygon points='80,24 90,40 70,40' fill='url(%23t)' stroke='%232b1f06' stroke-width='1.2'/%3E%3Cpolygon points='100,24 110,40 90,40' fill='url(%23t)' stroke='%232b1f06' stroke-width='1.2'/%3E%3C/svg%3E");
+}
+
+.jogo-titulo-zelda {
+    font-family: "Cinzel Decorative", Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-transform: none;
+    letter-spacing: 1px;
+    color: rgb(187, 144, 4);
+    font-size: 20pt;
+}
+
+.jogo-item-zelda .jogo-curiosidades {
+    margin-top: 28px;
+    padding: 0 0 0 18px;
+    border-left: 4px solid rgb(187, 144, 4);
+}
+
+.jogo-item-zelda .jogo-impacto {
+    margin-top: 20px;
+    padding: 0;
+}
+
+/* Triforce flutuante */
+.jogo-item-zelda .jogo-topo::before {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(255, 224, 102, 0.22) 0%,
+        rgba(212, 165, 32, 0.08) 45%,
+        transparent 70%
+    );
+    opacity: 0.45;
+    transform: scale(0.9);
+    transition: opacity 0.4s ease, transform 0.5s ease;
+    pointer-events: none;
+}
+
+.jogo-item-zelda .jogo-topo::after {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    width: 190px;
+    height: 165px;
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 174'%3E%3Cdefs%3E%3ClinearGradient id='goldLight' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23fff1a8'/%3E%3Cstop offset='45%25' stop-color='%23e5b73b'/%3E%3Cstop offset='100%25' stop-color='%238c6211'/%3E%3C/linearGradient%3E%3ClinearGradient id='goldBevel' x1='0' y1='1' x2='0' y2='0'%3E%3Cstop offset='0%25' stop-color='%236b4809'/%3E%3Cstop offset='100%25' stop-color='%23fce373'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg stroke='%233d2904' stroke-width='2.2' stroke-linejoin='round'%3E%3Cpolygon points='100,6 146,86 54,86' fill='url(%23goldLight)'/%3E%3Cpolygon points='100,16 136,80 64,80' fill='none' stroke='url(%23goldBevel)' stroke-width='1.5' opacity='0.75'/%3E%3Cpolygon points='54,86 100,166 8,166' fill='url(%23goldLight)'/%3E%3Cpolygon points='54,96 90,160 18,160' fill='none' stroke='url(%23goldBevel)' stroke-width='1.5' opacity='0.75'/%3E%3Cpolygon points='146,86 192,166 100,166' fill='url(%23goldLight)'/%3E%3Cpolygon points='146,96 182,160 110,160' fill='none' stroke='url(%23goldBevel)' stroke-width='1.5' opacity='0.75'/%3E%3C/g%3E%3C/svg%3E");
+    filter:
+        drop-shadow(0 10px 12px rgba(0, 0, 0, 0.75))
+        drop-shadow(0 0 8px rgba(235, 190, 55, 0.3));
+    animation: triforce-flutuar 3.8s ease-in-out infinite;
+    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
+}
+
+.jogo-item-zelda .jogo-topo:hover::before {
+    opacity: 1;
+    transform: scale(1.18);
+}
+
+.jogo-item-zelda .jogo-topo:hover::after {
+    animation-play-state: paused;
+    transform: translateY(-6px) scale(1.1) rotateY(180deg);
+    filter:
+        drop-shadow(0 14px 18px rgba(0, 0, 0, 0.8))
+        drop-shadow(0 0 22px rgba(255, 223, 95, 0.9))
+        brightness(1.18);
+}
+
+.jogo-item-zelda .jogo-topo:active::after {
+    transform: scale(0.97) rotateY(360deg);
+    filter:
+        drop-shadow(0 0 32px rgba(255, 240, 150, 1))
+        brightness(1.35);
+}
+
+@keyframes triforce-flutuar {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-9px); }
+}
+
+/* ==========================================================================
+   4. #2 SUPER MARIO WORLD
+   ========================================================================== */
+
+.jogo-item-mariow {
+    font-family: "Fredoka", Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 13pt;
+    padding: 46px 52px 105px;
+    color: aliceblue;
+    background-color: #6ab4f5;
+    background-image:
+        radial-gradient(circle at 14% 12%, rgba(255, 252, 210, 0.55), transparent 34%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 220'%3E%3Cg stroke='%2316421b' stroke-width='3' stroke-linejoin='round'%3E%3Cpath d='M70,210 C70,175 110,175 110,210 Z' fill='%2339a841'/%3E%3Cpath d='M102,210 C102,165 150,165 150,210 Z' fill='%234cc452'/%3E%3Cpath d='M520,210 C520,172 565,172 565,210 Z' fill='%2339a841'/%3E%3Cpath d='M558,210 C558,162 605,162 605,210 Z' fill='%234cc452'/%3E%3Cpath d='M760,210 C760,176 798,176 798,210 Z' fill='%234cc452'/%3E%3C/g%3E%3C/svg%3E"),
+        linear-gradient(180deg, #4b8fe2 0%, #7ec0f7 68%, #b3defc 100%);
+    background-size: auto, 900px 220px, 100% 100%;
+    background-repeat: no-repeat, repeat-x, no-repeat;
+    background-position: center, bottom left, center;
+    border: 4px solid #2b7a34;
+    border-radius: 10px;
+    box-shadow:
+        inset 0 0 0 3px rgba(255, 255, 255, 0.3),
+        0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* Colinas e chão */
+.jogo-item-mariow::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 152px;
+    pointer-events: none;
+    z-index: 0;
+    background-repeat: repeat-x;
+    background-size: 640px 156px;
+    background-position: bottom left;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 156'%3E%3Cdefs%3E%3ClinearGradient id='hillGrad' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%2358c953'/%3E%3Cstop offset='55%25' stop-color='%233ca83b'/%3E%3Cstop offset='100%25' stop-color='%23267d29'/%3E%3C/linearGradient%3E%3ClinearGradient id='dirtGrad' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23c98744'/%3E%3Cstop offset='100%25' stop-color='%238c5423'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg stroke='%23153d19' stroke-width='3'%3E%3Cpath d='M32,128 C32,48 122,48 122,128 Z' fill='url(%23hillGrad)'/%3E%3Cline x1='69' y1='78' x2='69' y2='93' stroke='%23153d19' stroke-width='2.6' stroke-linecap='round'/%3E%3Cline x1='85' y1='78' x2='85' y2='93' stroke='%23153d19' stroke-width='2.6' stroke-linecap='round'/%3E%3C/g%3E%3Cg stroke='%23153d19' stroke-width='3'%3E%3Cpath d='M235,128 C235,14 355,14 355,128 Z' fill='url(%23hillGrad)'/%3E%3Cline x1='284' y1='58' x2='284' y2='76' stroke='%23153d19' stroke-width='2.8' stroke-linecap='round'/%3E%3Cline x1='306' y1='58' x2='306' y2='76' stroke='%23153d19' stroke-width='2.8' stroke-linecap='round'/%3E%3C/g%3E%3Cg stroke='%23153d19' stroke-width='3'%3E%3Cpath d='M485,128 C485,68 560,68 560,128 Z' fill='url(%23hillGrad)'/%3E%3Cline x1='514' y1='92' x2='514' y2='105' stroke='%23153d19' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='528' y1='92' x2='528' y2='105' stroke='%23153d19' stroke-width='2.5' stroke-linecap='round'/%3E%3C/g%3E%3Cg fill='%23c47d3b' stroke='%233d210a' stroke-width='2.5'%3E%3Cpath d='M152,128 L152,102 L160,96 L168,102 L168,128 Z'/%3E%3Cpath d='M174,128 L174,102 L182,96 L190,102 L190,128 Z'/%3E%3Cpath d='M196,128 L196,102 L204,96 L212,102 L212,128 Z'/%3E%3C/g%3E%3Crect x='-2' y='124' width='644' height='11' fill='%2347b842' stroke='%23153d19' stroke-width='2.5'/%3E%3Crect x='-2' y='135' width='644' height='21' fill='url(%23dirtGrad)' stroke='%233d210a' stroke-width='2.5'/%3E%3C/svg%3E");
+}
+
+/* Nuvens */
+.jogo-item-mariow::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 60px;
+    left: 0;
+    right: 0;
+    pointer-events: none;
+    z-index: 0;
+    background-repeat: repeat-x;
+    background-size: 900px 500px;
+    background-position: 0 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 500'%3E%3Cdefs%3E%3Cg id='n'%3E%3Cpath d='M70,95 C45,95 45,65 72,65 C75,40 115,35 125,58 C140,40 175,50 172,75 C195,78 192,95 172,95 Z' fill='white' stroke='%23a9c8ec' stroke-width='3'/%3E%3Cellipse cx='105' cy='76' rx='4' ry='8' fill='%23222'/%3E%3Cellipse cx='130' cy='76' rx='4' ry='8' fill='%23222'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23n' transform='translate(20 0)'/%3E%3Cuse href='%23n' transform='translate(340 -10) scale(0.8)'/%3E%3Cuse href='%23n' transform='translate(600 30) scale(1.1)'/%3E%3Cuse href='%23n' transform='translate(160 200) scale(0.9)'/%3E%3Cuse href='%23n' transform='translate(560 190) scale(1.2)'/%3E%3Cuse href='%23n' transform='translate(740 300) scale(0.8)'/%3E%3C/svg%3E");
+    animation: nuvens-mariow 90s linear infinite;
+}
+
+@keyframes nuvens-mariow {
+    from { background-position: 0 0; }
+    to   { background-position: 900px 0; }
+}
+
+.jogo-titulo-mariow {
+    font-family: "Fredoka", Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 28pt;
+    text-shadow:
+        2px 2px 0 #000,
+        -1px -1px 0 #1b1919,
+        1px -1px 0 #000,
+        -1px 1px 0 #000;
+}
+
+.jogo-titulo-mariow .vermelho { color: #e52521; }
+.jogo-titulo-mariow .azul     { color: #0b6fd6; }
+.jogo-titulo-mariow .amarelo  { color: #fbd000; }
+.jogo-titulo-mariow .verde    { color: #43b047; }
+
+.jogo-item-mariow .jogo-capa {
+    box-shadow: 10px 18px 20px 3px rgb(38, 71, 114);
+}
+
+.jogo-item-mariow .jogo-nota {
+    padding: 16px 28px;
+    margin: 0;
+    background-color: #fbd000;
+    border: 3px solid #244480;
+    box-shadow: 0 4px 0 #1b3361;
+    color: #152238;
+}
+
+.jogo-item-mariow .jogo-curiosidades {
+    border-left: 4px solid rgb(27, 175, 54);
+    border-radius: 0 8px 8px 0;
+    background-color: rgba(15, 36, 72, 0.58);
+}
+
+.jogo-item-mariow .jogo-impacto {
+    margin-top: 24px;
+    border-left: 4px solid #fbd000;
+    border-radius: 0 8px 8px 0;
+    background-color: rgba(15, 36, 72, 0.62);
+}
+
+/* Elementos de cenário do Mario World */
+.koopa-voador {
+    position: absolute;
+    top: 120px;
+    left: -80px;
+    width: 60px;
+    image-rendering: pixelated;
+    pointer-events: none;
+    z-index: 0;
+    animation: koopa-voar 25s linear infinite;
+}
+
+.koopa2 { top: 220px; animation-delay: -8s; }
+.koopa3 { top: 300px; animation-delay: -20s; }
+
+@keyframes koopa-voar {
+    from { left: -80px; }
+    to   { left: 100%; }
+}
+
+.blocos-topo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 40px;
+    z-index: 1;
+    pointer-events: none;
+    background-repeat: repeat-x;
+    background-size: 320px 40px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 40'%3E%3Cdefs%3E%3Cg id='b'%3E%3Crect x='1' y='1' width='38' height='38' fill='%23c8741c' stroke='%234a2400' stroke-width='2'/%3E%3Cpath d='M1,20H39M20,1V20M10,20V39M30,20V39' stroke='%234a2400' stroke-width='2' fill='none'/%3E%3C/g%3E%3Cg id='q'%3E%3Crect x='1' y='1' width='38' height='38' fill='%23fbd000' stroke='%236b3a00' stroke-width='2'/%3E%3Cpath d='M15,16C15,8 25,8 25,16C25,21 20,21 20,26' stroke='%236b3a00' stroke-width='4' fill='none'/%3E%3Ccircle cx='20' cy='32' r='2.5' fill='%236b3a00'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23b' x='0'/%3E%3Cuse href='%23b' x='40'/%3E%3Cuse href='%23q' x='80'/%3E%3Cuse href='%23b' x='120'/%3E%3Cuse href='%23b' x='160'/%3E%3Cuse href='%23q' x='200'/%3E%3Cuse href='%23b' x='240'/%3E%3Cuse href='%23b' x='280'/%3E%3C/svg%3E");
+}
+
+.cano {
+    position: absolute;
+    top: 40px;
+    bottom: 32px;
+    width: 44px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.cano-esq { left: 0; }
+.cano-dir { right: 0; }
+
+.cano::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 26px;
+    box-sizing: border-box;
+    border: 3px solid #0f3d17;
+    border-radius: 3px;
+    background: linear-gradient(90deg, #1c6b2a 0%, #43b047 20%, #8be37a 38%, #43b047 62%, #1c6b2a 100%);
+}
+
+.cano::after {
+    content: "";
+    position: absolute;
+    top: 26px;
+    bottom: 0;
+    left: 4px;
+    right: 4px;
+    box-sizing: border-box;
+    border: 3px solid #0f3d17;
+    border-top: none;
+    background: linear-gradient(90deg, #1c6b2a 0%, #43b047 20%, #8be37a 38%, #43b047 62%, #1c6b2a 100%);
+}
+
+/* Bloco "?" flutuante */
+.jogo-item-mariow .jogo-topo::after {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    width: 145px;
+    height: 145px;
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect x='4' y='4' width='112' height='112' rx='10' fill='%23f7a81b' stroke='%233a1d04' stroke-width='6'/%3E%3Crect x='10' y='10' width='100' height='100' rx='6' fill='none' stroke='%23ffe47a' stroke-width='4'/%3E%3Ccircle cx='18' cy='18' r='3.5' fill='%233a1d04'/%3E%3Ccircle cx='102' cy='18' r='3.5' fill='%233a1d04'/%3E%3Ccircle cx='18' cy='102' r='3.5' fill='%233a1d04'/%3E%3Ccircle cx='102' cy='102' r='3.5' fill='%233a1d04'/%3E%3Ctext x='63' y='88' text-anchor='middle' font-family='Arial Black, sans-serif' font-weight='900' font-size='76' fill='%233a1d04'%3E%3F%3C/text%3E%3Ctext x='59' y='84' text-anchor='middle' font-family='Arial Black, sans-serif' font-weight='900' font-size='76' fill='%23fff6d6' stroke='%233a1d04' stroke-width='3'%3E%3F%3C/text%3E%3C/svg%3E");
+    filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.35));
+    animation: bloco-mariow-flutuar 2.8s ease-in-out infinite;
+    transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.25s ease;
+}
+
+.jogo-item-mariow .jogo-topo:hover::after {
+    animation-play-state: paused;
+    transform: translateY(-16px) scale(1.08);
+    filter:
+        drop-shadow(0 12px 16px rgba(0, 0, 0, 0.45))
+        drop-shadow(0 0 18px rgba(255, 224, 102, 0.85));
+}
+
+.jogo-item-mariow .jogo-topo:active::after {
+    transform: translateY(-22px) scale(0.96) rotate(-6deg);
+}
+
+@keyframes bloco-mariow-flutuar {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-7px); }
+}
+
+/* ==========================================================================
+   5. #3 SUPER MARIO 64
+   ========================================================================== */
+
+.jogo-item-mario {
+    font-family: "Fredoka", Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 13pt;
+    padding: 46px 52px 105px;
+    color: aliceblue;
+    background: linear-gradient(180deg, #4aa8e0 0%, #b5e3f7 100%);
+    border: 9px solid #57351f;
+    border-radius: 7px;
+    box-shadow:
+        0 0 0 4px #b58a48,
+        0 3px 5px rgba(0, 0, 0, 0.5),
+        inset 0 0 0 2px #d5ad68,
+        inset 0 0 0 4px #8a572e,
+        inset 0 0 0 6px #c18b49,
+        inset 0 0 0 8px #59371f;
+}
+
+.jogo-item-mario::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("https://i.imgur.com/HAG1yKR.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 0;
+}
+
+.jogo-item-mario::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(20, 30, 45, 0.35);
+    z-index: 0;
+    pointer-events: none;
+}
+
+.jogo-titulo-mario {
+    font-family: "Lilita One", Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 28pt;
+    color: #e52521;
+    text-shadow:
+        1px 1px 0 #7a0f0d,
+        2px 2px 0 #7a0f0d,
+        3px 3px 0 #7a0f0d,
+        4px 4px 0 #7a0f0d,
+        5px 5px 0 #7a0f0d,
+        8px 8px 10px rgba(0, 0, 0, 0.5);
+}
+
+.jogo-item-mario .jogo-capa {
+    box-shadow: 10px 18px 20px 3px rgb(91, 108, 130);
+}
+
+.jogo-item-mario .jogo-curiosidades,
+.jogo-item-mario .jogo-impacto {
+    border-radius: 8px;
+    border-left: 4px solid rgba(255, 70, 70, 0.75);
+    background-color: rgba(34, 25, 19, 0.38);
+    backdrop-filter: blur(3px);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+}
+
+/* Estrela flutuante */
+.jogo-item-mario .jogo-topo::before {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(255, 232, 110, 0.34) 0%,
+        rgba(255, 196, 36, 0.14) 48%,
+        transparent 72%
+    );
+    opacity: 0.5;
+    transform: scale(0.92);
+    transition: opacity 0.35s ease, transform 0.45s ease;
+    pointer-events: none;
+}
+
+.jogo-item-mario .jogo-topo::after {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    width: 155px;
+    height: 155px;
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cdefs%3E%3CradialGradient id='starBody' cx='42%25' cy='35%25' r='65%25'%3E%3Cstop offset='0%25' stop-color='%23fffbe0'/%3E%3Cstop offset='38%25' stop-color='%23ffe033'/%3E%3Cstop offset='78%25' stop-color='%23f2a900'/%3E%3Cstop offset='100%25' stop-color='%23b56c00'/%3E%3C/radialGradient%3E%3ClinearGradient id='eyeGrad' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23333333'/%3E%3Cstop offset='55%25' stop-color='%23050505'/%3E%3Cstop offset='100%25' stop-color='%23000000'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpolygon points='80,10 101,54 149,61 114,95 123,143 80,120 37,143 46,95 11,61 59,54' fill='url(%23starBody)' stroke='%23593200' stroke-width='4.5' stroke-linejoin='round'/%3E%3Cellipse cx='65' cy='76' rx='9' ry='17' fill='url(%23eyeGrad)'/%3E%3Cellipse cx='95' cy='76' rx='9' ry='17' fill='url(%23eyeGrad)'/%3E%3Cellipse cx='63' cy='70' rx='3.2' ry='5.5' fill='%23ffffff' opacity='0.9'/%3E%3Cellipse cx='93' cy='70' rx='3.2' ry='5.5' fill='%23ffffff' opacity='0.9'/%3E%3C/svg%3E");
+    filter:
+        drop-shadow(0 8px 10px rgba(0, 0, 0, 0.55))
+        drop-shadow(0 0 12px rgba(255, 220, 75, 0.65));
+    animation: estrela-m64-flutuar 3.2s ease-in-out infinite;
+    transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
+}
+
+.jogo-item-mario .jogo-topo:hover::before {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+.jogo-item-mario .jogo-topo:hover::after {
+    animation-play-state: paused;
+    transform: translateY(-8px) scale(1.12) rotateY(180deg);
+    filter:
+        drop-shadow(0 12px 16px rgba(0, 0, 0, 0.65))
+        drop-shadow(0 0 24px rgba(255, 232, 95, 0.95))
+        brightness(1.15);
+}
+
+.jogo-item-mario .jogo-topo:active::after {
+    transform: translateY(-12px) scale(0.96) rotateY(360deg);
+    filter:
+        drop-shadow(0 0 32px rgba(255, 245, 160, 1))
+        brightness(1.3);
+}
+
+@keyframes estrela-m64-flutuar {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+}
+
+/* ==========================================================================
+   6. #4 OUTER WILDS
+   ========================================================================== */
+
+.jogo-item-outer-wilds {
+    padding: 46px 52px 60px;
+    background: radial-gradient(ellipse at 85% 50%, #1b1233 0%, #070914 70%);
+    border-radius: 4px;
+    box-shadow:
+        0 0 0 2px #0b0e14,
+        0 10px 24px rgba(0, 0, 0, 0.55);
+    color: #f3e9d2;
+}
+
+.jogo-item-outer-wilds::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../styles/images/outer-wilds-fundo.svg");
+    background-size: cover;
+    background-position: right center;
+    background-repeat: no-repeat;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Moldura metálica */
+.jogo-item-outer-wilds::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    background-image:
+        radial-gradient(circle at 50% 50%, #f1f4f9 0 2px, #a3adbd 3px 6px, #20262f 7px 8.5px, transparent 9px),
+        radial-gradient(circle at 50% 50%, #f1f4f9 0 2px, #a3adbd 3px 6px, #20262f 7px 8.5px, transparent 9px),
+        radial-gradient(circle at 50% 50%, #f1f4f9 0 2px, #a3adbd 3px 6px, #20262f 7px 8.5px, transparent 9px),
+        radial-gradient(circle at 50% 50%, #f1f4f9 0 2px, #a3adbd 3px 6px, #20262f 7px 8.5px, transparent 9px),
+        linear-gradient(135deg, #d3dae6 0, #9aa4b5 30%, #596375 70%, #2a303c 100%),
+        linear-gradient(225deg, #d3dae6 0, #9aa4b5 30%, #596375 70%, #2a303c 100%),
+        linear-gradient(45deg, #d3dae6 0, #9aa4b5 30%, #596375 70%, #2a303c 100%),
+        linear-gradient(315deg, #d3dae6 0, #9aa4b5 30%, #596375 70%, #2a303c 100%),
+        radial-gradient(circle at 50% 50%, #eef2f8 0 1px, #98a2b3 1.5px 3px, #2a313d 3.5px 4.5px, transparent 5px),
+        radial-gradient(circle at 50% 50%, #eef2f8 0 1px, #98a2b3 1.5px 3px, #2a313d 3.5px 4.5px, transparent 5px),
+        radial-gradient(circle at 50% 50%, #eef2f8 0 1px, #98a2b3 1.5px 3px, #2a313d 3.5px 4.5px, transparent 5px),
+        radial-gradient(circle at 50% 50%, #eef2f8 0 1px, #98a2b3 1.5px 3px, #2a313d 3.5px 4.5px, transparent 5px),
+        linear-gradient(90deg, transparent 0 237px, rgba(0, 0, 0, 0.6) 237px 239px, rgba(255, 255, 255, 0.2) 239px 240px),
+        linear-gradient(90deg, transparent 0 237px, rgba(0, 0, 0, 0.6) 237px 239px, rgba(255, 255, 255, 0.2) 239px 240px),
+        linear-gradient(180deg, transparent 0 237px, rgba(0, 0, 0, 0.6) 237px 239px, rgba(255, 255, 255, 0.2) 239px 240px),
+        linear-gradient(180deg, transparent 0 237px, rgba(0, 0, 0, 0.6) 237px 239px, rgba(255, 255, 255, 0.2) 239px 240px),
+        linear-gradient(180deg, #aeb8c8 0, #c9d2df 1px, #8a94a6 4px, #626c7d 10px, #434b5a 15px, #151a23 15px 16.5px, #e0802c 16.5px 18px, #7a3d12 18px 20px),
+        linear-gradient(0deg, #aeb8c8 0, #c9d2df 1px, #8a94a6 4px, #626c7d 10px, #434b5a 15px, #151a23 15px 16.5px, #e0802c 16.5px 18px, #7a3d12 18px 20px),
+        linear-gradient(90deg, #aeb8c8 0, #c9d2df 1px, #8a94a6 4px, #626c7d 10px, #434b5a 15px, #151a23 15px 16.5px, #e0802c 16.5px 18px, #7a3d12 18px 20px),
+        linear-gradient(270deg, #aeb8c8 0, #c9d2df 1px, #8a94a6 4px, #626c7d 10px, #434b5a 15px, #151a23 15px 16.5px, #e0802c 16.5px 18px, #7a3d12 18px 20px);
+    background-size:
+        52px 52px, 52px 52px, 52px 52px, 52px 52px,
+        52px 52px, 52px 52px, 52px 52px, 52px 52px,
+        48px 16px, 48px 16px, 16px 48px, 16px 48px,
+        240px 20px, 240px 20px, 20px 240px, 20px 240px,
+        100% 20px, 100% 20px, 20px 100%, 20px 100%;
+    background-position:
+        left top, right top, left bottom, right bottom,
+        left top, right top, left bottom, right bottom,
+        0 0, 0 100%, 0 0, 100% 0,
+        100px 0, 100px 100%, 0 100px, 100% 100px,
+        0 0, 0 100%, 0 0, 100% 0;
+    background-repeat:
+        no-repeat, no-repeat, no-repeat, no-repeat,
+        no-repeat, no-repeat, no-repeat, no-repeat,
+        repeat-x, repeat-x, repeat-y, repeat-y,
+        repeat-x, repeat-x, repeat-y, repeat-y,
+        no-repeat, no-repeat, no-repeat, no-repeat;
+}
+
+.jogo-titulo-outer-wilds {
+    font-family: "Space Mono", 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 28pt;
+}
+
+.jogo-item-outer-wilds .jogo-capa {
+    box-shadow: 10px 18px 20px 3px rgb(91, 108, 130);
+}
+
+.jogo-item-outer-wilds .jogo-curiosidades,
+.jogo-item-outer-wilds .jogo-impacto {
+    border-radius: 8px;
+    border-left: 4px solid #ff9a3a;
+    background-color: rgba(5, 6, 15, 0.62);
+}
+
+/* Ciclo do Sol e Supernova */
+.jogo-item-outer-wilds .jogo-topo::before,
+.jogo-item-outer-wilds .jogo-topo::after {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    position: relative;
+    border-radius: 50%;
+    pointer-events: none;
+    will-change: transform, opacity, filter;
+}
+
+.jogo-item-outer-wilds .jogo-topo::before {
+    width: 240px;
+    height: 240px;
+    background: radial-gradient(
+        circle,
+        rgba(255, 170, 60, 0.5) 0%,
+        rgba(255, 120, 40, 0.2) 40%,
+        transparent 70%
+    );
+    animation: ow-sol-brilho 22s infinite;
+}
+
+.jogo-item-outer-wilds .jogo-topo::after {
+    width: 150px;
+    height: 150px;
+    background: radial-gradient(
+        circle at 42% 38%,
+        #fff3b8 0%,
+        #ffd24a 30%,
+        #ff9a24 68%,
+        #e2531a 100%
+    );
+    outline: 4px solid rgba(255, 235, 200, 0);
+    animation:
+        ow-sol-corpo 22s infinite,
+        ow-sol-tremor 22s infinite;
+}
+
+@keyframes ow-sol-corpo {
+    0%, 10% {
+        transform: scale(1);
+        opacity: 1;
+        filter: hue-rotate(0deg) saturate(1) brightness(1) drop-shadow(0 0 16px rgba(255, 170, 60, 0.7));
+        outline-color: rgba(255, 235, 200, 0);
+    }
+    45% {
+        outline-color: rgba(255, 235, 200, 0);
+        transform: scale(1.15);
+        filter: hue-rotate(-14deg) saturate(1.15) brightness(1) drop-shadow(0 0 22px rgba(255, 120, 40, 0.75));
+    }
+    72% {
+        outline-color: rgba(255, 235, 200, 0);
+        transform: scale(1.6);
+        opacity: 1;
+        filter: hue-rotate(-38deg) saturate(1.5) brightness(0.85) drop-shadow(0 0 34px rgba(255, 50, 20, 0.85));
+    }
+    78% {
+        outline-color: rgba(255, 235, 200, 0);
+        transform: scale(1.75);
+        filter: hue-rotate(-38deg) saturate(1.6) brightness(1.1) drop-shadow(0 0 50px rgba(255, 80, 30, 1));
+        animation-timing-function: cubic-bezier(0.6, 0, 1, 1);
+    }
+    79% {
+        outline-color: rgba(255, 235, 200, 0);
+        transform: scale(0.7);
+        filter: hue-rotate(-20deg) saturate(0.5) brightness(1.8) drop-shadow(0 0 60px rgba(255, 255, 255, 1));
+        animation-timing-function: cubic-bezier(0.1, 0.9, 0.2, 1);
+    }
+    81% {
+        transform: scale(4.5);
+        opacity: 0.9;
+        filter: hue-rotate(0deg) saturate(0.3) brightness(1.8) drop-shadow(0 0 80px rgba(255, 255, 255, 1));
+        outline-color: rgba(255, 240, 210, 0.9);
+    }
+    86% {
+        transform: scale(7);
+        opacity: 0;
+        filter: hue-rotate(0deg) saturate(0.6) brightness(1.4) drop-shadow(0 0 80px rgba(255, 200, 120, 0));
+        outline-color: rgba(255, 240, 210, 0);
+    }
+    90% {
+        transform: scale(0.5);
+        opacity: 0;
+        filter: hue-rotate(0deg) saturate(1) brightness(1) drop-shadow(0 0 16px rgba(255, 170, 60, 0.7));
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+        filter: hue-rotate(0deg) saturate(1) brightness(1) drop-shadow(0 0 16px rgba(255, 170, 60, 0.7));
+        outline-color: rgba(255, 235, 200, 0);
+    }
+}
+
+@keyframes ow-sol-brilho {
+    0%, 10% { transform: scale(1); opacity: 0.55; filter: hue-rotate(0deg); }
+    45% { transform: scale(1.2); opacity: 0.65; filter: hue-rotate(-14deg); }
+    72% { transform: scale(1.6); opacity: 0.8; filter: hue-rotate(-38deg); }
+    78% { transform: scale(1.9); opacity: 0.9; filter: hue-rotate(-38deg); }
+    81% { transform: scale(3); opacity: 1; filter: hue-rotate(0deg); }
+    86% { transform: scale(4); opacity: 0; filter: hue-rotate(0deg); }
+    90% { transform: scale(1); opacity: 0; filter: hue-rotate(0deg); }
+    100% { transform: scale(1); opacity: 0.55; filter: hue-rotate(0deg); }
+}
+
+@keyframes ow-sol-tremor {
+    0%, 62%, 79%, 100% { translate: 0 0; }
+    64% { translate: 2px -1px; }
+    66% { translate: -2px 1px; }
+    68% { translate: 2px 2px; }
+    70% { translate: -3px -1px; }
+    72% { translate: 3px 1px; }
+    74% { translate: -3px 2px; }
+    76% { translate: 4px -2px; }
+    77% { translate: -4px 2px; }
+    78% { translate: 3px -3px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .jogo-item-outer-wilds .jogo-topo::before,
+    .jogo-item-outer-wilds .jogo-topo::after {
+        animation: none;
+    }
+}
+
+/* ==========================================================================
+   7. #5 DRAGON QUEST
+   ========================================================================== */
+
+.jogo-item-dragonq {
+    padding: 46px 52px 50px;
+    background-color: #1a0f2e;
+    color: aliceblue;
+}
+
+.jogo-item-dragonq::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-image: url("https://media.tenor.com/wQsL7I4n59UAAAAC/ta2nb-dragon-quest.gif");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    filter: brightness(0.60) saturate(1.05);
+}
+
+/* Borda estilo caixa de diálogo clássica */
+.jogo-item-dragonq::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    border: 4px solid #ffffff;
+    border-radius: 2px;
+    box-shadow:
+        0 0 0 8px #000000,
+        inset 0 0 0 3px #ffffff,
+        inset 0 0 0 6px #1a1a1a,
+        0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.jogo-titulo-dragonq {
+    font-family: "DotGothic16", 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    letter-spacing: 3px;
+    font-size: 28pt;
+    color: #9348aa;
+    text-shadow:
+        4px 4px 0 #3a1e08,
+        -1px -1px 0 #583012,
+        1px -1px 0 #3a1e08,
+        -1px 1px 0 #3a1e08,
+        0 0 12px rgba(255, 180, 60, 0.45);
+}
+
+.jogo-item-dragonq .jogo-capa {
+    box-shadow: 10px 18px 20px 3px rgb(34, 40, 49);
+}
+
+.jogo-item-dragonq .jogo-nota {
+    padding: 12px 28px;
+    background-color: #000000;
+    border: 3px solid #ffffff;
+    border-radius: 2px;
+    box-shadow: inset 0 0 0 2px #333;
+    color: #ffe08a;
+    font-family: "DotGothic16", sans-serif;
+}
+
+.jogo-item-dragonq .jogo-curiosidades,
+.jogo-item-dragonq .jogo-impacto {
+    margin-top: 18px;
+    background-color: rgba(0, 0, 0, 0.82);
+    border: 3px solid #ffffff;
+    border-radius: 2px;
+    box-shadow: inset 0 0 0 2px #1a1a1a;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+}
+
+/* Slime flutuante */
+.jogo-item-dragonq .jogo-topo::after {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    width: 130px;
+    height: 130px;
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 220'%3E%3Cdefs%3E%3ClinearGradient id='slimeBody' x1='30%25' y1='20%25' x2='70%25' y2='90%25'%3E%3Cstop offset='0%25' stop-color='%2355d0ff'/%3E%3Cstop offset='55%25' stop-color='%2322a8f0'/%3E%3Cstop offset='100%25' stop-color='%230e6cb8'/%3E%3C/linearGradient%3E%3ClinearGradient id='slimeShine' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23ffffff' stop-opacity='0.55'/%3E%3Cstop offset='100%25' stop-color='%23ffffff' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cellipse cx='100' cy='130' rx='78' ry='70' fill='url(%23slimeBody)' stroke='%230a3a6a' stroke-width='5'/%3E%3Cpath d='M100 18 C112 45 118 70 112 95 C106 78 100 65 94 95 C88 70 94 45 100 18Z' fill='url(%23slimeBody)' stroke='%230a3a6a' stroke-width='5' stroke-linejoin='round'/%3E%3Cellipse cx='72' cy='105' rx='22' ry='28' fill='url(%23slimeShine)'/%3E%3Ccircle cx='78' cy='125' r='14' fill='%23ffffff' stroke='%23111' stroke-width='3'/%3E%3Ccircle cx='122' cy='125' r='14' fill='%23ffffff' stroke='%23111' stroke-width='3'/%3E%3Ccircle cx='78' cy='127' r='7' fill='%23111'/%3E%3Ccircle cx='122' cy='127' r='7' fill='%23111'/%3E%3Ccircle cx='74' cy='121' r='3' fill='%23ffffff'/%3E%3Ccircle cx='118' cy='121' r='3' fill='%23ffffff'/%3E%3Cpath d='M78 155 Q100 172 122 155' fill='none' stroke='%23e07a4a' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E");
+    filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.45));
+    animation: slime-flutuar 3.2s ease-in-out infinite;
+    transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.3s ease;
+}
+
+.jogo-item-dragonq .jogo-topo:hover::after {
+    animation-play-state: paused;
+    transform: translateY(-14px) scale(1.12);
+    filter:
+        drop-shadow(0 14px 18px rgba(0, 0, 0, 0.5))
+        drop-shadow(0 0 18px rgba(80, 200, 255, 0.55));
+}
+
+.jogo-item-dragonq .jogo-topo:active::after {
+    transform: translateY(-6px) scale(0.92);
+}
+
+@keyframes slime-flutuar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* ==========================================================================
+   8. #6 BALDUR'S GATE 3
+   ========================================================================== */
+
+.jogo-item-bg {
+    padding: 48px 56px 46px;
+    background-color: #291343;
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(30, 17, 43, 0.98) 0%,
+            rgba(42, 25, 57, 0.94) 30%,
+            rgba(42, 25, 57, 0.78) 50%,
+            rgba(35, 22, 43, 0.35) 75%,
+            rgba(20, 15, 25, 0.20) 100%
+        ),
+        url("https://i.pinimg.com/1200x/1f/dd/be/1fddbeed3158c3e1af73ebec885b17e0.jpg");
+    background-size: 100% 100%, 48% auto;
+    background-position: center, right center;
+    background-repeat: no-repeat;
+    color: #e8d9b5;
+    border-radius: 4px;
+}
+
+.jogo-item-bg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.18;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='4'/%3E%3CfeColorMatrix values='0 0 0 0 0.6 0 0 0 0 0.45 0 0 0 0 0.25 0 0 0 0.4 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.jogo-item-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    border-radius: 4px;
+    border: 3px solid #c9a227;
+    box-shadow:
+        0 0 0 6px #2a1f0e,
+        0 0 0 9px #8a6e1f,
+        inset 0 0 0 2px #e8d48b,
+        inset 0 0 0 5px #5c4510,
+        0 10px 28px rgba(0, 0, 0, 0.65),
+        0 0 40px rgba(201, 162, 39, 0.15);
+}
+
+.jogo-titulo-bg {
+    font-family: "IM Fell English SC", 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: none;
+    letter-spacing: 1px;
+    color: #e8d48b;
+    text-shadow:
+        0 0 12px rgba(201, 162, 39, 0.45),
+        2px 2px 0 #2a1f0e;
+}
+
+.jogo-item-bg .jogo-capa {
+    border: 3px solid #c9a227;
+    box-shadow:
+        0 0 0 4px #2a1f0e,
+        10px 16px 24px rgba(0, 0, 0, 0.55);
+}
+
+.jogo-item-bg .jogo-nota {
+    padding: 12px 28px;
+    background: linear-gradient(145deg, #3a2a12, #1f160a);
+    border: 2px solid #c9a227;
+    border-radius: 3px;
+    box-shadow: inset 0 0 0 1px #8a6e1f;
+    color: #e8d48b;
+    font-family: "Cinzel Decorative", Georgia, serif;
+}
+
+.jogo-item-bg .jogo-curiosidades,
+.jogo-item-bg .jogo-impacto {
+    margin-top: 18px;
+    background: linear-gradient(145deg, rgba(35, 25, 45, 0.85), rgba(20, 14, 30, 0.9));
+    border: 2px solid #c9a227;
+    border-radius: 3px;
+    box-shadow: inset 0 0 0 1px #5c4510;
+    color: #e8d9b5;
+}
+
+/* Dado D20 flutuante */
+.jogo-item-bg .jogo-topo::after {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    width: 155px;
+    height: 155px;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200/svg' viewBox='0 0 200 200'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23f4dfaa'/%3E%3Cstop offset='.45' stop-color='%23b99a58'/%3E%3Cstop offset='1' stop-color='%235d3e70'/%3E%3C/linearGradient%3E%3ClinearGradient id='p' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop stop-color='%238d6b9c'/%3E%3Cstop offset='1' stop-color='%23251b35'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M100 7 L174 61 L188 139 L100 193 L12 139 L26 61Z' fill='%23180f24' stroke='url(%23g)' stroke-width='5'/%3E%3Cg stroke='%23c5a66b' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M100 7 L100 76 L26 61Z' fill='%236c507d'/%3E%3Cpath d='M100 7 L174 61 L100 76Z' fill='%23a184a8'/%3E%3Cpath d='M26 61 L100 76 L12 139Z' fill='%233c294c'/%3E%3Cpath d='M174 61 L188 139 L100 76Z' fill='%235b426d'/%3E%3Cpath d='M12 139 L100 76 L100 193Z' fill='url(%23p)'/%3E%3Cpath d='M188 139 L100 76 L100 193Z' fill='%23412d50'/%3E%3C/g%3E%3Cpath d='M100 76 L100 193 M26 61 L100 139 L174 61 M12 139 L100 139 L188 139' stroke='%23e7cc91' stroke-width='1.5' fill='none' opacity='.65'/%3E%3Cpath d='M100 91 L124 111 L100 131 L76 111Z' fill='%231b1127' stroke='%23e8d48b' stroke-width='2'/%3E%3Ctext x='100' y='119' text-anchor='middle' font-family='Georgia' font-size='25' font-weight='bold' fill='%23f4dfaa'%3E20%3C/text%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    filter:
+        drop-shadow(0 9px 10px rgba(0, 0, 0, 0.65))
+        drop-shadow(0 0 10px rgba(155, 104, 180, 0.35));
+    animation: d20-flutuar 3.5s ease-in-out infinite;
+    transition: transform 0.45s ease, filter 0.4s ease;
+}
+
+.jogo-item-bg .jogo-topo:hover::after {
+    transform: translateY(-9px) rotate(12deg) scale(1.12);
+    filter:
+        drop-shadow(0 12px 14px rgba(0, 0, 0, 0.7))
+        drop-shadow(0 0 22px rgba(190, 140, 220, 0.75));
+}
+
+@keyframes d20-flutuar {
+    0%, 100% { transform: translateY(0) rotate(-3deg); }
+    50% { transform: translateY(-10px) rotate(3deg); }
+}
+
+/* ==========================================================================
+   9. #7 GRAND THEFT AUTO: SAN ANDREAS
+   ========================================================================== */
+
+.jogo-item-gta {
+    padding: 46px 52px 60px;
+    background-color: #29251d;
+    color: aliceblue;
+    border: 12px solid;
+    border-image: repeating-linear-gradient(
+        45deg,
+        #f58a1f 0 16px,
+        #1b1b1b 16px 32px
+    ) 12;
+    box-shadow:
+        inset 0 0 0 3px #0e0e0c,
+        0 10px 24px rgba(0, 0, 0, 0.55);
+}
+
+.jogo-item-gta::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image:
+        linear-gradient(90deg, rgba(20, 20, 17, 0.82), rgba(20, 20, 17, 0.30)),
+        url("https://i.pinimg.com/736x/7b/fc/d1/7bfcd1348466b3b4f7ad18c08a0c20d4.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transform: scaleX(-1);
+}
+
+.jogo-titulo-gta {
+    font-family: "Permanent Marker", 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.jogo-item-gta .jogo-capa {
+    box-shadow:
+        0 0 0 4px #2a1f0e,
+        10px 16px 24px rgba(0, 0, 0, 0.55);
+}
+
+.jogo-item-gta .jogo-curiosidades {
+    border-left: 5px solid #f58a1f;
+    background-color: rgba(14, 14, 12, 0.6);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+.jogo-item-gta .jogo-curiosidades::before {
+    content: "";
+    display: block;
+    height: 4px;
+    margin-bottom: 12px;
+    background: repeating-linear-gradient(
+        90deg,
+        #f5c518 0 18px,
+        transparent 18px 32px
+    );
+}
+
+/* Estrela de procurado + sirene */
+.jogo-item-gta .jogo-topo::before {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(255, 40, 40, 0.45) 0%,
+        rgba(255, 40, 40, 0.15) 50%,
+        transparent 72%
+    );
+    opacity: 0;
+    transform: scale(0.8);
+    transition: opacity 0.35s ease, transform 0.45s ease;
+    pointer-events: none;
+}
+
+.jogo-item-gta .jogo-topo::after {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    width: 155px;
+    height: 155px;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cdefs%3E%3ClinearGradient id='ouro' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23fff3a8'/%3E%3Cstop offset='.5' stop-color='%23f5c518'/%3E%3Cstop offset='1' stop-color='%23b8860b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpolygon points='80,18 95.9,62.2 142.8,63.6 105.7,92.3 118.8,137.4 80,111 41.2,137.4 54.3,92.3 17.2,63.6 64.1,62.2' fill='url(%23ouro)' stroke='%23201400' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    filter:
+        drop-shadow(0 8px 10px rgba(0, 0, 0, 0.6))
+        drop-shadow(0 0 10px rgba(245, 197, 24, 0.5));
+    animation: gta-estrela-flutuar 3s ease-in-out infinite;
+    transition: transform 0.45s ease;
+}
+
+.jogo-item-gta .jogo-topo:hover::before {
+    opacity: 1;
+    transform: scale(1.2);
+    animation: gta-brilho-sirene 0.7s steps(1) infinite;
+}
+
+.jogo-item-gta .jogo-topo:hover::after {
+    transform: scale(1.15) rotate(12deg);
+    animation: gta-estrela-sirene 0.7s steps(1) infinite;
+}
+
+.jogo-item-gta .jogo-topo:active::after {
+    transform: scale(0.95) rotate(-8deg);
+}
+
+@keyframes gta-estrela-flutuar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+@keyframes gta-estrela-sirene {
+    0%, 100% {
+        filter:
+            drop-shadow(0 8px 10px rgba(0, 0, 0, 0.6))
+            drop-shadow(0 0 22px rgba(255, 40, 40, 1));
+    }
+    50% {
+        filter:
+            drop-shadow(0 8px 10px rgba(0, 0, 0, 0.6))
+            drop-shadow(0 0 22px rgba(40, 110, 255, 1));
+    }
+}
+
+@keyframes gta-brilho-sirene {
+    0%, 100% { filter: hue-rotate(0deg); }
+    50% { filter: hue-rotate(220deg); }
+}
+
+/* ==========================================================================
+   10. #8 HALF-LIFE 2
+   ========================================================================== */
+
+.jogo-item-hl2 {
+    padding: 46px 52px 60px;
+    background:
+        repeating-linear-gradient(135deg, rgba(255, 106, 0, 0.05) 0 2px, transparent 2px 14px),
+        radial-gradient(ellipse at 85% 50%, rgba(255, 106, 0, 0.28) 0%, transparent 60%),
+        linear-gradient(180deg, #1b1511 0%, #0c0a08 100%);
+    border: 8px solid #e8590c;
+    border-radius: 4px;
+    box-shadow:
+        inset 0 0 0 3px #0a0a0a,
+        inset 0 0 0 5px #ff8c1a,
+        0 10px 24px rgba(0, 0, 0, 0.55);
+    color: #f1e6d8;
+}
+
+.jogo-item-hl2::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cg stroke='%23ff7a1a' stroke-width='15' stroke-linecap='square' stroke-linejoin='miter' fill='none'%3E%3Cpath d='M48 42 H68 L110 120'/%3E%3Cpath d='M88 80 L52 120'/%3E%3C/g%3E%3C/svg%3E") 70% center / auto 90% no-repeat;
+    opacity: 0.07;
+    pointer-events: none;
+}
+
+.jogo-titulo-hl2 {
+    font-family: "Barlow Condensed", 'Gill Sans', Calibri, 'Trebuchet MS', sans-serif;
+    letter-spacing: 3px;
+    color: #ff7a1a;
+    text-shadow:
+        2px 2px 0 #0a0a0a,
+        0 0 14px rgba(255, 106, 0, 0.45);
+}
+
+.jogo-item-hl2 .jogo-capa {
+    box-shadow:
+        0 0 0 4px #ff7a1a,
+        0 0 0 7px #0a0a0a,
+        10px 16px 24px rgba(0, 0, 0, 0.6);
+}
+
+.jogo-item-hl2 .jogo-nota {
+    background-color: #ff7a1a;
+    border: 3px solid #0a0a0a;
+    border-radius: 4px;
+    color: #0a0a0a;
+    font-family: "Russo One", 'Gill Sans', Calibri, sans-serif;
+}
+
+.jogo-item-hl2 .jogo-curiosidades,
+.jogo-item-hl2 .jogo-impacto {
+    border-left: 5px solid #ff7a1a;
+    background-color: rgba(10, 10, 10, 0.65);
+}
+
+.jogo-item-hl2 .jogo-curiosidades::before {
+    content: "// ARQUIVO DA RESISTÊNCIA";
+    display: block;
+    margin-bottom: 10px;
+    font-family: "Space Mono", monospace;
+    font-size: 10pt;
+    letter-spacing: 2px;
+    color: #ff7a1a;
+}
+
+/* Lambda interativo */
+.jogo-item-hl2 .jogo-topo::before {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    width: 210px;
+    height: 210px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(255, 106, 0, 0.45) 0%,
+        rgba(255, 106, 0, 0.15) 50%,
+        transparent 72%
+    );
+    opacity: 0.4;
+    transform: scale(0.9);
+    transition: opacity 0.35s ease, transform 0.45s ease;
+    pointer-events: none;
+}
+
+.jogo-item-hl2 .jogo-topo::after {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    width: 155px;
+    height: 155px;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cdefs%3E%3CradialGradient id='f' cx='50%25' cy='40%25' r='70%25'%3E%3Cstop offset='0' stop-color='%23302418'/%3E%3Cstop offset='1' stop-color='%230b0908'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='80' cy='80' r='68' fill='url(%23f)' stroke='%23ff6a00' stroke-width='7'/%3E%3Ccircle cx='80' cy='80' r='58' fill='none' stroke='%23ff6a00' stroke-width='1.5' opacity='.5'/%3E%3Cg stroke='%23ff7a1a' stroke-width='15' stroke-linecap='square' stroke-linejoin='miter' fill='none'%3E%3Cpath d='M48 42 H68 L110 120'/%3E%3Cpath d='M88 80 L52 120'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    filter:
+        drop-shadow(0 8px 10px rgba(0, 0, 0, 0.6))
+        drop-shadow(0 0 10px rgba(255, 106, 0, 0.5));
+    animation: hl2-lambda-pulsar 2.4s ease-in-out infinite;
+    transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.jogo-item-hl2 .jogo-topo:hover::before {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+.jogo-item-hl2 .jogo-topo:hover::after {
+    transform: scale(1.12) rotateY(360deg);
+}
+
+.jogo-item-hl2 .jogo-topo:active::after {
+    transform: scale(0.95) rotateY(360deg);
+    filter:
+        drop-shadow(0 0 30px rgba(255, 180, 90, 1))
+        brightness(1.4);
+}
+
+@keyframes hl2-lambda-pulsar {
+    0%, 100% {
+        filter:
+            drop-shadow(0 8px 10px rgba(0, 0, 0, 0.6))
+            drop-shadow(0 0 6px rgba(255, 106, 0, 0.4));
+    }
+    50% {
+        filter:
+            drop-shadow(0 8px 10px rgba(0, 0, 0, 0.6))
+            drop-shadow(0 0 18px rgba(255, 106, 0, 0.9));
+    }
+}
+
+/* ==========================================================================
+   11. #9 SKYRIM
+   ========================================================================== */
+
+.jogo-item-skyrim {
+    padding: 46px 52px 70px;
+    background:
+        radial-gradient(ellipse at 80% 0%, rgba(120, 170, 220, 0.22) 0%, transparent 55%),
+        linear-gradient(180deg, #0b1017 0%, #1a2430 100%);
+    border: 10px solid;
+    border-image: linear-gradient(
+        135deg,
+        #9aa5b1,
+        #2b3038 40%,
+        #707a86 60%,
+        #23282f
+    ) 10;
+    box-shadow:
+        inset 0 0 0 2px #05070a,
+        inset 0 0 0 4px #5d6874,
+        0 10px 24px rgba(0, 0, 0, 0.6);
+    color: #dbe6f2;
+}
+
+.jogo-item-skyrim::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 200' preserveAspectRatio='none'%3E%3Cpath d='M0 200 V110 L110 50 L190 100 L300 20 L400 110 L500 70 L610 130 L720 30 L830 120 L940 60 L1040 110 L1130 40 L1200 100 V200Z' fill='%23141c26'/%3E%3Cpath d='M0 200 V150 L90 100 L170 140 L280 80 L380 150 L480 110 L590 160 L700 90 L810 155 L920 105 L1030 150 L1120 100 L1200 140 V200Z' fill='%2307090d'/%3E%3C/svg%3E") bottom / 100% 190px no-repeat;
+    pointer-events: none;
+}
+
+.jogo-item-skyrim::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background-image:
+        radial-gradient(2px 2px at 20px 30px, #ffffff, transparent),
+        radial-gradient(2px 2px at 90px 120px, #ffffff, transparent),
+        radial-gradient(1.5px 1.5px at 150px 70px, #dfeaff, transparent),
+        radial-gradient(2.5px 2.5px at 60px 180px, #ffffff, transparent),
+        radial-gradient(1.5px 1.5px at 190px 150px, #ffffff, transparent);
+    background-size: 220px 220px;
+    opacity: 0.5;
+    pointer-events: none;
+    animation: skyrim-neve 14s linear infinite;
+}
+
+@keyframes skyrim-neve {
+    from { background-position: 0 0; }
+    to { background-position: 40px 220px; }
+}
+
+.jogo-titulo-skyrim {
+    font-family: "Uncial Antiqua", 'IM Fell English SC', Georgia, serif;
+    letter-spacing: 4px;
+    font-size: 28pt;
+    color: #cfd8e3;
+    text-shadow:
+        2px 2px 0 #05070a,
+        0 0 16px rgba(127, 216, 255, 0.35);
+}
+
+.jogo-item-skyrim .jogo-capa {
+    box-shadow:
+        0 0 0 3px #7d8793,
+        0 0 0 6px #05070a,
+        10px 16px 24px rgba(0, 0, 0, 0.65);
+}
+
+.jogo-item-skyrim .jogo-nota {
+    background-color: #1b2430;
+    border: 3px solid #7d8793;
+    border-radius: 4px;
+    color: #e6eef7;
+    font-family: "IM Fell English SC", Georgia, serif;
+}
+
+.jogo-item-skyrim .jogo-curiosidades,
+.jogo-item-skyrim .jogo-impacto {
+    border-left: 5px solid #7aa2c8;
+    background-color: rgba(5, 8, 12, 0.7);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+.jogo-item-skyrim .jogo-curiosidades::before {
+    content: "❖ DIÁRIO DO DOVAHKIIN ❖";
+    display: block;
+    margin-bottom: 10px;
+    font-family: "IM Fell English SC", Georgia, serif;
+    font-size: 12pt;
+    letter-spacing: 3px;
+    color: #9fc3e6;
+}
+
+/* Pedra de runas */
+.jogo-item-skyrim .jogo-topo::before {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    z-index: 2;
+    width: 155px;
+    height: 155px;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' stroke='%237fd8ff'%3E%3Cpath d='M62 48 H98'/%3E%3Cpath d='M80 48 V120'/%3E%3Cpath d='M62 74 L80 86 L98 74'/%3E%3Cpath d='M64 104 L80 118 L96 104'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    filter: drop-shadow(0 0 8px rgba(127, 216, 255, 0.95));
+    opacity: 0;
+    animation: skyrim-respirar 4s ease-in-out infinite;
+    transition: transform 0.4s ease;
+}
+
+.jogo-item-skyrim .jogo-topo::after {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    z-index: 1;
+    width: 155px;
+    height: 155px;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cdefs%3E%3ClinearGradient id='p' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23666f7a'/%3E%3Cstop offset='1' stop-color='%23262b32'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M30 152 V64 Q30 12 80 12 Q130 12 130 64 V152Z' fill='url(%23p)' stroke='%230b0d10' stroke-width='5'/%3E%3Cpath d='M40 146 V66 Q40 22 80 22 Q120 22 120 66 V146Z' fill='none' stroke='%2395a0ad' stroke-width='1.5' opacity='.35'/%3E%3Cg fill='none' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' stroke='%23566574'%3E%3Cpath d='M62 48 H98'/%3E%3Cpath d='M80 48 V120'/%3E%3Cpath d='M62 74 L80 86 L98 74'/%3E%3Cpath d='M64 104 L80 118 L96 104'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.7));
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.jogo-item-skyrim .jogo-topo:hover::before {
+    opacity: 1;
+    animation: none;
+    transform: scale(1.06);
+    filter:
+        drop-shadow(0 0 10px rgba(127, 216, 255, 1))
+        drop-shadow(0 0 24px rgba(127, 216, 255, 0.8));
+}
+
+.jogo-item-skyrim .jogo-topo:hover::after {
+    transform: scale(1.06);
+    filter:
+        drop-shadow(0 8px 12px rgba(0, 0, 0, 0.7))
+        drop-shadow(0 0 18px rgba(127, 216, 255, 0.45));
+}
+
+.jogo-item-skyrim .jogo-topo:active::before {
+    transform: scale(1.12);
+    filter:
+        drop-shadow(0 0 16px rgba(255, 255, 255, 1))
+        drop-shadow(0 0 36px rgba(127, 216, 255, 1))
+        brightness(1.5);
+}
+
+@keyframes skyrim-respirar {
+    0%, 100% { opacity: 0; }
+    50% { opacity: 0.35; }
+}
+
+/* ==========================================================================
+   12. #10 COUNTER-STRIKE 1.6
+   ========================================================================== */
+
+.jogo-item-cs {
+    padding: 46px 52px 60px;
+    background-color: #353b32;
+    background-image:
+        radial-gradient(ellipse at 80% 30%, rgba(190, 160, 100, 0.2), transparent 55%),
+        repeating-linear-gradient(
+            135deg,
+            transparent 0 12px,
+            rgba(0, 0, 0, 0.08) 12px 14px
+        ),
+        linear-gradient(120deg, #252d29, #55513d 65%, #252d29);
+    border: 8px solid #6c7055;
+    box-shadow:
+        inset 0 0 0 3px #171d19,
+        inset 0 0 35px rgba(0, 0, 0, 0.65),
+        0 10px 24px rgba(0, 0, 0, 0.6);
+    color: #e5e0c9;
+}
+
+.jogo-titulo-cs {
+    font-family: "Russo One", sans-serif;
+    letter-spacing: 3px;
+    color: #d9d4b5;
+    text-shadow: 3px 3px 0 #151a17;
+}
+
+.jogo-item-cs .jogo-capa {
+    box-shadow:
+        0 0 0 4px #171d19,
+        0 0 0 7px #858568,
+        10px 16px 24px rgba(0, 0, 0, 0.65);
+}
+
+.jogo-item-cs .jogo-nota {
+    background: #343c32;
+    border: 3px solid #a6a17a;
+    border-radius: 3px;
+    color: #e8dfb7;
+    font-family: "Russo One", sans-serif;
+}
+
+.jogo-item-cs .jogo-curiosidades,
+.jogo-item-cs .jogo-impacto {
+    border-left: 5px solid #c1a45e;
+    background: rgba(15, 20, 17, 0.72);
+}
+
+.jogo-item-cs .jogo-curiosidades::before {
+    content: "// INTELIGÊNCIA DE COMBATE";
+    display: block;
+    margin-bottom: 10px;
+    color: #d2b66f;
+    font-family: "Space Mono", monospace;
+    font-size: 10pt;
+    letter-spacing: 2px;
+}
+
+/* Mira decorativa */
+.jogo-item-cs .jogo-topo::before {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(205, 180, 112, 0.22),
+        rgba(205, 180, 112, 0.06) 50%,
+        transparent 72%
+    );
+    animation: cs-pulso 3s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.jogo-item-cs .jogo-topo::after {
+    content: "";
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    width: 155px;
+    height: 155px;
+    cursor: pointer;
+    background:
+        linear-gradient(#c9b77d, #c9b77d) center / 2px 100% no-repeat,
+        linear-gradient(90deg, #c9b77d, #c9b77d) center / 100% 2px no-repeat,
+        radial-gradient(
+            circle,
+            transparent 0 34%,
+            #c9b77d 35% 36%,
+            transparent 37% 58%,
+            #c9b77d 59% 60%,
+            transparent 61%
+        );
+    filter: drop-shadow(0 0 8px rgba(201, 183, 125, 0.45));
+    transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.jogo-item-cs .jogo-topo:hover::after {
+    transform: rotate(45deg) scale(1.08);
+    filter: drop-shadow(0 0 15px rgba(230, 205, 130, 0.8));
+}
+
+@keyframes cs-pulso {
+    0%, 100% { opacity: 0.35; transform: scale(0.9); }
+    50% { opacity: 0.85; transform: scale(1.08); }
+}
+
+/* ==========================================================================
+   13. RESPONSIVIDADE
+   ========================================================================== */
+
+@media (max-width: 1000px) {
+    .jogo-topo {
+        grid-template-columns: 220px minmax(0, 1fr) 130px;
+        gap: 20px;
+    }
+
+    .jogo-topo .jogo-capa {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    /* Enfeites da 3ª coluna redimensionados */
+    .jogo-item-zelda .jogo-topo::after {
+        width: 130px;
+        height: 113px;
+    }
+
+    .jogo-item-mariow .jogo-topo::after,
+    .jogo-item-bg .jogo-topo::after,
+    .jogo-item-gta .jogo-topo::after,
+    .jogo-item-hl2 .jogo-topo::after,
+    .jogo-item-outer-wilds .jogo-topo::after,
+    .jogo-item-skyrim .jogo-topo::before,
+    .jogo-item-skyrim .jogo-topo::after,
+    .jogo-item-cs .jogo-topo::after {
+        width: 110px;
+        height: 110px;
+    }
+
+    .jogo-item-mario .jogo-topo::after {
+        width: 115px;
+        height: 115px;
+    }
+
+    .jogo-item-dragonq .jogo-topo::after {
+        width: 100px;
+        height: 100px;
+    }
+
+    /* Brilhos de fundo dos enfeites */
+    .jogo-item-zelda .jogo-topo::before,
+    .jogo-item-mario .jogo-topo::before,
+    .jogo-item-outer-wilds .jogo-topo::before,
+    .jogo-item-gta .jogo-topo::before,
+    .jogo-item-hl2 .jogo-topo::before,
+    .jogo-item-cs .jogo-topo::before {
+        width: 150px;
+        height: 150px;
+    }
+}
   background-color: #292055;
   color: #f0e6d2;
   margin-bottom: 5px;
