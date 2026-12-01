@@ -1,31 +1,50 @@
 
- /* Cabeçalho */
+ /* ===== Identidade visual geral do site ===== */
 
-.ranking-secao  {
-    background-color: rgb(41, 40, 55);
-    
+body {
+    background-color: #222021;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    font-family: "Trebuchet MS", "Lucida Sans Unicode",
+                 "Lucida Sans", sans-serif;
 }
 
+/* Área geral do ranking */
+.ranking-secao {
+    background-color: transparent;
+    padding: 25px 0 40px;
+}
+
+/* Título principal */
 .ranking-titulo {
-    text-align: center;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #fff;
+    font-family: "Trebuchet MS", sans-serif;
     font-size: 32pt;
-    color: blue;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 3px 3px 0 #991b26;
+    margin: 20px 0 40px;
 }
 
-.jogo-capa {
-   width: 300px;
-    height: auto;
-    margin-left: 10px;
-
-    box-shadow: 10px 18px 20px 3px rgb(39, 38, 26);
-
-}
-
+/* Lista */
 .ranking-lista {
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: "Trebuchet MS", sans-serif;
     font-size: 13pt;
-    
+    padding: 0;
+    margin: 0;
+}
+
+/* Rodapé no mesmo estilo da página inicial */
+footer {
+    background-color: #292055;
+    color: #ff4757;
+    margin: 30px 0 0;
+    padding: 18px;
+    text-align: center;
+    font-size: 12px;
+    border-top: 3px solid #590d15;
 }
 
  /* 1: Ocarina of Time */
