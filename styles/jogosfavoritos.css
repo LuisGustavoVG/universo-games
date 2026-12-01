@@ -140,20 +140,31 @@ body {
 
 /* ===== CONTEUDO MOSTRAR MAIS ====*/
 
-.btn-mais{
+.btn-mais {
   display: block;
-  font-size: 10px;
+  font-size: 9px;
   font-weight: bold;
   text-transform: uppercase;
   letter-spacing: 1px;
   text-decoration: none;
   text-align: center;
   color: #f0e6d2;
-  background-color: #ff4757;
-  padding: 8px 6px;
-  border: 3px solid #590d15;
-  border-radius: 6px;
-  transition: all 0.1s ease;
+  background-color: #4045ce;
+  padding: 5px 8px;
+  border: 3px solid #1f0d59;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-mais:hover {
+  background-color: #556de5;
+  transform: scale(1.08);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn-mais:active {
+  transform: scale(0.95);
 }
 
 .mostrar-mais {
@@ -167,7 +178,7 @@ body {
   text-align: center;
   padding: 25px 15px;
   margin-top: 40px;
-  border-top: 1px solid #ccc;
+ 
   color: #888;
   font-size: 14px;
 }

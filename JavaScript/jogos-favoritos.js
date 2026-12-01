@@ -20,6 +20,6 @@ botoesMais.forEach(function(botao) {
     const estaAberto = info.classList.contains('ativo');
     
     this.setAttribute('aria-expanded', estaAberto);
-    this.textContent = estaAberto ? '- mostrar menos' : '+ mostrar mais';
+    this.textContent = estaAberto ? ' mostrar menos' : ' mostrar mais';
   });
 });
